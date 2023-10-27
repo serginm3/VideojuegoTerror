@@ -21,6 +21,9 @@ public class FlashlightController : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.F))
         {
+
+            Light.SetActive(!Light.activeInHierarchy);
+            /*
             toggle = !toggle;
 
             if (toggle == false)
@@ -33,7 +36,7 @@ public class FlashlightController : MonoBehaviour
             {
                 Light.SetActive(true);
 
-            }
+            }*/
 
         }
         

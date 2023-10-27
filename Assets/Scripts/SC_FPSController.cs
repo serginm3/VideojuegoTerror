@@ -13,6 +13,7 @@ public class SC_FPSController : MonoBehaviour
     public Camera playerCamera;
     public float lookSpeed = 2.0f;
     public float lookXLimit = 45.0f;
+    public LayerMask layerMask;
 
     CharacterController characterController;
     Vector3 moveDirection = Vector3.zero;
@@ -20,6 +21,42 @@ public class SC_FPSController : MonoBehaviour
 
     [HideInInspector]
     public bool canMove = true;
+
+    public void RayCastCamera()
+    {
+        //playerCamera.transform.position;
+        //playerCamera.transform.forward;
+        //2.0f
+        //Interact
+
+
+        RaycastHit hit;
+        // Does the ray intersect any objects excluding the player layer
+        if (Physics.Raycast(playerCamera.transform.position, playerCamera.transform.forward, out hit, Mathf.Infinity))
+        {
+
+            if (hit.transform.gameObject.layer == 7)
+            {
+                
+                if (hit.transform.TryGetComponent<Interactor>(out Interactor interactor))
+                {
+                    interactor.Interact();
+                }
+                Debug.DrawRay(playerCamera.transform.position, playerCamera.transform.forward * hit.distance, Color.yellow, 10);
+                Debug.Log("Did Hit");
+            }
+            else
+            {
+                Debug.DrawRay(playerCamera.transform.position, playerCamera.transform.forward * 1000, Color.white);
+                Debug.Log("Did not Hit");
+            };
+            
+
+            
+        }
+        
+
+    }
 
     void Start()
     {
@@ -70,5 +107,11 @@ public class SC_FPSController : MonoBehaviour
             playerCamera.transform.localRotation = Quaternion.Euler(rotationX, 0, 0);
             transform.rotation *= Quaternion.Euler(0, Input.GetAxis("Mouse X") * lookSpeed, 0);
         }
+        RayCastCamera();
+
+        
+
     }
+
+    
 }
