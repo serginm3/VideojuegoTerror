@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class trapdoorController : Interactor
@@ -16,6 +17,8 @@ public class trapdoorController : Interactor
             InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
             InteractText.text = "Presiona E para entrar";
             Debug.Log("Trapdoor");
+
+            Destroy(InteractText.gameObject, 0.3f);
         }
 
         
@@ -25,7 +28,12 @@ public class trapdoorController : Interactor
     public override void Use()
     {
         Debug.Log("Used Trapdoor");
-        GameObject.Find("FPSPlayer").transform.position = new Vector3(0f, 1.26f, -86.13f);
+
+        GameObject player = GameObject.Find("FPSPlayer");
+
+        player.GetComponent<CharacterController>().enabled = false;
+        player.transform.position = new Vector3(0f, 1.26f, -86.13f);
+        player.GetComponent<CharacterController>().enabled = true;
 
     }
 
