@@ -41,14 +41,19 @@ public class SC_FPSController : MonoBehaviour
                 if (hit.transform.TryGetComponent<Interactor>(out Interactor interactor))
                 {
                     interactor.Interact();
+
+                    if (Input.GetKeyDown(KeyCode.E))
+                    {
+                        interactor.Use();
+                    }
                 }
                 Debug.DrawRay(playerCamera.transform.position, playerCamera.transform.forward * hit.distance, Color.yellow, 10);
-                Debug.Log("Did Hit");
+                //Debug.Log("Did Hit");
             }
             else
             {
                 Debug.DrawRay(playerCamera.transform.position, playerCamera.transform.forward * 1000, Color.white);
-                Debug.Log("Did not Hit");
+                //Debug.Log("Did not Hit");
             };
             
 
