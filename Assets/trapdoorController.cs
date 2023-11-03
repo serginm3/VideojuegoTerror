@@ -1,12 +1,23 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class trapdoorController : Interactor
 {
-    public override void Interact()
+    
+
+    public override void Use()
     {
-        throw new System.NotImplementedException();
+        Debug.Log("Used Trapdoor");
+
+        GameObject player = GameObject.Find("FPSPlayer");
+
+        player.GetComponent<CharacterController>().enabled = false;
+        player.transform.position = new Vector3(0f, 1.26f, -86.13f);
+        player.GetComponent<CharacterController>().enabled = true;
+
     }
 
     // Start is called before the first frame update
@@ -18,6 +29,10 @@ public class trapdoorController : Interactor
     // Update is called once per frame
     void Update()
     {
-        
+        if (InteractText != null)
+        {
+            InteractText.transform.rotation = Camera.main.transform.rotation;
+        }
+
     }
 }
