@@ -53,15 +53,10 @@ public class gunController : MonoBehaviour
 
         Vector3 direction = fpsCam.transform.forward + new Vector3(x, y, 0);
 
-        if (Physics.Raycast(fpsCam.transform.position, direction, out rayHit, range)) {
+        if (Physics.Raycast(fpsCam.transform.position, direction, out rayHit, range, enemy)) {
         
             Debug.Log(rayHit.collider.name);
 
-            GameObject particle = Instantiate(bulletHoleGraphic);
-            particle.transform.position = rayHit.point;
-            particle.transform.forward = rayHit.normal;
-            
-            Debug.DrawRay(fpsCam.transform.position, direction*range, Color.red, 5);
             /*
              NO BORRAR
               if (rayHit.collider.CompareTag("Enemy"))
@@ -75,7 +70,7 @@ public class gunController : MonoBehaviour
 
         }
 
-        
+        Instantiate(bulletHoleGraphic, rayHit.point, Quaternion.Euler(0, 180, 0));
         //transform.forward
         flash.Play();
         //Instantiate(muzzleFlash, attackPoint.position, Quaternion.identity);
