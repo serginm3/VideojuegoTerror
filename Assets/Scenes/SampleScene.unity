@@ -5368,7 +5368,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1910940444}
-  m_Father: {fileID: 90058004}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -6380,14 +6380,15 @@ PrefabInstance:
       propertyPath: m_CullingMask.m_Bits
       value: 183
       objectReference: {fileID: 0}
+    - target: {fileID: 8674172146977658944, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 877745428001148689, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
-      insertIndex: 0
-      addedObject: {fileID: 1796734234}
-    - targetCorrespondingSourceObject: {fileID: 877745428001148689, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
-      insertIndex: 2
+      insertIndex: 1
       addedObject: {fileID: 8325203953635833568}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
@@ -6427,6 +6428,10 @@ PrefabInstance:
       propertyPath: muzzleFlash
       value: 
       objectReference: {fileID: 1000010254994808, guid: 9defeac88977c0d448aa4541073ee9e4, type: 3}
+    - target: {fileID: 4228230067960987493, guid: e1f46e2caa4a9ac4bb60b9e6a2e8aecb, type: 3}
+      propertyPath: enemy.m_Bits
+      value: 449
+      objectReference: {fileID: 0}
     - target: {fileID: 4228230067960987493, guid: e1f46e2caa4a9ac4bb60b9e6a2e8aecb, type: 3}
       propertyPath: bulletHoleGraphic
       value: 
@@ -6494,6 +6499,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1361248864}
+  - {fileID: 1796734234}
   - {fileID: 4512964366093227236}
   - {fileID: 1675710643}
   - {fileID: 1105561706}
