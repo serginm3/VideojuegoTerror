@@ -16,7 +16,7 @@ public class gunController : MonoBehaviour
     public LayerMask enemy;
     public ParticleSystem flash;
 
-    public GameObject bulletHoleGraphic; //muzzleFlash
+    public GameObject bulletHoleGraphic, enemyImpact; //muzzleFlash
 
     private void Start()
     {
@@ -57,10 +57,22 @@ public class gunController : MonoBehaviour
         
             Debug.Log(rayHit.collider.name);
 
+            GameObject impact = null; //Instantiate(bulletHoleGraphic);
+            Debug.Log(rayHit.collider.gameObject.layer);
+            if (rayHit.collider.gameObject.layer !=  LayerMask.GetMask("enemy")) //not enemy
+            {
+                impact =  Instantiate(bulletHoleGraphic);
 
+            } else //enemy
+            {
 
+                impact = Instantiate(enemyImpact);
+            }
+            
 
-            Instantiate(bulletHoleGraphic, rayHit.point, Quaternion.Euler(0, 180, 0));
+            impact.transform.position = rayHit.point;
+
+            impact.transform.forward = rayHit.normal; 
 
             /*
              NO BORRAR
