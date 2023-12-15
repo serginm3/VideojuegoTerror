@@ -43,7 +43,7 @@ public class gunController : MonoBehaviour
         } 
 
     }
-
+    public LayerMask shootAt;
     private void Shoot()
     {
         readyToShoot = false;
@@ -53,7 +53,7 @@ public class gunController : MonoBehaviour
 
         Vector3 direction = fpsCam.transform.forward + new Vector3(x, y, 0);
 
-        if (Physics.Raycast(fpsCam.transform.position, direction, out rayHit, range)) {
+        if (Physics.Raycast(fpsCam.transform.position, direction, out rayHit, range, shootAt)) {
         
             Debug.Log(rayHit.collider.name);
 
