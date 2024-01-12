@@ -4584,7 +4584,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a20e2eeb8f8755c43b728b4f634f63e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  target: {fileID: 1806183787}
+  target: {fileID: 0}
 --- !u!135 &1157974707
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7052,11 +7052,6 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
---- !u!4 &1806183787 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
-  m_PrefabInstance: {fileID: 4512964366093227236}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1826166089
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8126,15 +8121,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 87.84
+      value: 87.63
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.7
+      value: 3.8
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -15.42
+      value: -15.31
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalRotation.w
@@ -8316,9 +8311,9 @@ Transform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 4512964366093227236}
   - {fileID: 1361248864}
   - {fileID: 1796734234}
-  - {fileID: 4512964366093227236}
   - {fileID: 1675710643}
   - {fileID: 1105561706}
   - {fileID: 1031567399}
