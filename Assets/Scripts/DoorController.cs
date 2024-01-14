@@ -15,6 +15,9 @@ public class DoorController : Interactor
     {
         this.gameObject.SetActive(false);
         Debug.Log("a");
+        Debug.Log("NotLookingDoor");
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
     }
 
     public override void StoppedLooking()

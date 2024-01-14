@@ -22,7 +22,7 @@ public class keyalmacenscript : Interactor
             InteractText.fontSize = 2;
             Debug.Log("Key");
 
-            Destroy(InteractText.gameObject, 0.3f);
+            
         }
 
     }
