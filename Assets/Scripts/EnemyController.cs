@@ -8,7 +8,7 @@ public class EnemyController : MonoBehaviour
 
     public Transform target;
     private NavMeshAgent agent;
-    string state;
+    public string state = "patrol";
     private void Start()
     {
         agent = GetComponent<NavMeshAgent>();
@@ -20,13 +20,24 @@ public class EnemyController : MonoBehaviour
         
 
     }
+
+    public void Stun()
+    {
+        agent.isStopped = true;
+        state = "stunned";
+        StartCoroutine(StunnedTime());
+    }
     void OnTriggerEnter(Collider player)
     {
-        if (player.tag == "Player")
+        if (state != "stunned")
         {
-            state = "Chasing";
+            if (player.tag == "Player")
+            {
+                state = "Chasing";
 
+            }
         }
+        
     }
     void OnTriggerStay(Collider player)
     {
@@ -38,26 +49,32 @@ public class EnemyController : MonoBehaviour
     }
     void OnTriggerExit(Collider player)
     {
-        if (player.tag == "Player")
-        {
-            state = "Lost";
-
-        }
+        
     }
     void Update()
     {
-        
-                if (agent.remainingDistance <= agent.stoppingDistance) //done with path
+        if (state != "stunned")
+        {
+            if (agent.remainingDistance <= agent.stoppingDistance) //done with path
+            {
+                Vector3 point;
+                if (RandomPoint(transform.position, 10, out point)) //pass in our centre point and radius of area
                 {
-                    Vector3 point;
-                    if (RandomPoint(transform.position, 10, out point)) //pass in our centre point and radius of area
-                    {
-                        Debug.DrawRay(point, Vector3.up, Color.blue, 1.0f); //so you can see with gizmos
-                        agent.SetDestination(point);
-                    }
+                    state = "patrol";
+                    Debug.DrawRay(point, Vector3.up, Color.blue, 1.0f); //so you can see with gizmos
+                    agent.SetDestination(point);
                 }
-
             }
+        }
+
+    }
+
+    public IEnumerator StunnedTime()
+    {
+        yield return new WaitForSeconds(2.0f);
+        state = "patrol";
+        agent.isStopped = false;
+    }
     bool RandomPoint(Vector3 center, float range, out Vector3 result)
     {
 

@@ -35,7 +35,7 @@ public class SC_FPSController : MonoBehaviour
 
         RaycastHit hit;
         // Does the ray intersect any objects excluding the player layer
-        if (Physics.Raycast(playerCamera.transform.position, playerCamera.transform.forward, out hit, Mathf.Infinity))
+        if (Physics.Raycast(playerCamera.transform.position, playerCamera.transform.forward, out hit, 5))
         {
 
             if (hit.transform.gameObject.layer == 7)

@@ -59,14 +59,18 @@ public class gunController : MonoBehaviour
 
             GameObject impact = null; //Instantiate(bulletHoleGraphic);
             Debug.Log(rayHit.collider.gameObject.layer);
-            if (rayHit.collider.gameObject.layer !=  LayerMask.GetMask("enemy")) //not enemy
-            {
-                impact =  Instantiate(bulletHoleGraphic);
-
-            } else //enemy
+            if (rayHit.collider.gameObject.layer == 8) //enemy
             {
 
+                Debug.Log("Enemy");
                 impact = Instantiate(enemyImpact);
+                Debug.Log(rayHit.collider.gameObject.transform.parent.gameObject.name);
+                rayHit.collider.gameObject.transform.parent.gameObject.GetComponent<BigMonsterDMGController>().TakeDamage(damage);
+
+            } else //not enemy
+            {
+                
+                impact = Instantiate(bulletHoleGraphic);
             }
             
 

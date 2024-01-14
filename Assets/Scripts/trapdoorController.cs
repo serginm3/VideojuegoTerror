@@ -39,7 +39,7 @@ public class trapdoorController : Interactor
 
     public override void StoppedLooking()
     {
-        Destroy(InteractText.gameObject);
+        Destroy(InteractText.gameObject, 0.3f);
     }
 
     // Start is called before the first frame update
