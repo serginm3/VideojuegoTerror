@@ -5,7 +5,7 @@ using UnityEngine;
 public class MedikitController : Interactor
 {
     // Start is called before the first frame update
-    public override void Interact()
+    public override void Looking()
     {
         //Debug.Log("Trapdoor");
         if (InteractText == null)
@@ -16,7 +16,6 @@ public class MedikitController : Interactor
             InteractText.fontSize = 2;
             Debug.Log("Medikit");
 
-            Destroy(InteractText.gameObject, 0.3f);
         }
 
 
@@ -28,6 +27,12 @@ public class MedikitController : Interactor
         Debug.Log("Used Medikit");
 
         GameObject.Find("HP").GetComponent<HPController>().UpdateHealth(+1);
+
+    }
+
+    public override void StoppedLooking()
+    {
+        Destroy(InteractText.gameObject, 0.3f);
 
     }
 

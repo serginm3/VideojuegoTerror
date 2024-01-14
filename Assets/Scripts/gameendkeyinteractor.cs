@@ -6,12 +6,7 @@ using UnityEngine.SceneManagement;
 public class gameendkeyinteractor : Interactor
 {
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-    public override void Interact()
+    public override void Looking()
     {
         Debug.Log("hola A");
         if (InteractText == null)
@@ -22,7 +17,7 @@ public class gameendkeyinteractor : Interactor
             InteractText.fontSize = 2;
             Debug.Log("game_end_key");
 
-            Destroy(InteractText.gameObject, 0.3f);
+            
         }
 
     }
@@ -34,5 +29,10 @@ public class gameendkeyinteractor : Interactor
 
         // Make the pickup object disappear
         gameObject.SetActive(false);
+    }
+
+    public override void StoppedLooking()
+    {
+        Destroy(InteractText.gameObject, 0.3f);
     }
 }

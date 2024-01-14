@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -14,6 +15,8 @@ public class SC_FPSController : MonoBehaviour
     public float lookSpeed = 2.0f;
     public float lookXLimit = 45.0f;
     public LayerMask layerMask;
+    public Boolean WasLookingInteractable;
+    Interactor PrevInteractable;
 
     CharacterController characterController;
     Vector3 moveDirection = Vector3.zero;
@@ -40,7 +43,9 @@ public class SC_FPSController : MonoBehaviour
                 
                 if (hit.transform.TryGetComponent<Interactor>(out Interactor interactor))
                 {
-                    interactor.Interact();
+                    interactor.Looking();
+                    WasLookingInteractable = true;
+                    PrevInteractable = interactor;
 
                     if (Input.GetKeyDown(KeyCode.E))
                     {
@@ -54,6 +59,10 @@ public class SC_FPSController : MonoBehaviour
             }
             else
             {
+                if (WasLookingInteractable) {
+                    PrevInteractable.StoppedLooking();
+                    WasLookingInteractable = false;
+                }
                 Debug.DrawRay(playerCamera.transform.position, playerCamera.transform.forward * 1000, Color.white);
                 //Debug.Log("Did not Hit");
             };

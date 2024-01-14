@@ -11,7 +11,7 @@ public class keyalmacenscript : Interactor
         
     }
 
-    public override void Interact()
+    public override void Looking()
     {
         Debug.Log("hola A");
         if (InteractText == null)
@@ -36,5 +36,10 @@ public class keyalmacenscript : Interactor
 
         // Make the pickup object disappear
         gameObject.SetActive(false);
+    }
+
+    public override void StoppedLooking()
+    {
+        Destroy(InteractText.gameObject, 0.3f);
     }
 }

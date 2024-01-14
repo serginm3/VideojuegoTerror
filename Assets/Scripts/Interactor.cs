@@ -8,7 +8,8 @@ public abstract class Interactor : MonoBehaviour
 {
     public TextMeshPro InteractPrefab;
     public TextMeshPro InteractText;
-    public abstract void Interact();
+    public abstract void Looking();
+    public abstract void StoppedLooking();
     public abstract void Use();
 
     public void Update()

@@ -8,7 +8,7 @@ public class trapdoorController : Interactor
 {
     
 
-    public override void Interact()
+    public override void Looking()
     {
         //Debug.Log("Trapdoor");
         if (InteractText == null)
@@ -18,7 +18,7 @@ public class trapdoorController : Interactor
             InteractText.text = "Presiona E para entrar";
             Debug.Log("Trapdoor");
 
-            Destroy(InteractText.gameObject, 0.3f);
+            
         }
 
         
@@ -35,6 +35,11 @@ public class trapdoorController : Interactor
         player.transform.position = new Vector3(0f, 1.26f, -86.13f);
         player.GetComponent<CharacterController>().enabled = true;
 
+    }
+
+    public override void StoppedLooking()
+    {
+        Destroy(InteractText.gameObject);
     }
 
     // Start is called before the first frame update
