@@ -36,6 +36,8 @@ public class keyalmacenscript : Interactor
 
         // Make the pickup object disappear
         gameObject.SetActive(false);
+
+
     }
 
     public override void StoppedLooking()
