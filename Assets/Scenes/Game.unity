@@ -21156,6 +21156,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 877745428001148689, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.7
+      objectReference: {fileID: 0}
     - target: {fileID: 1050449157894413847, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_Name
       value: FPSPlayer
