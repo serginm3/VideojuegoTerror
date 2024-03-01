@@ -49,6 +49,9 @@ public class pauseMenu : MonoBehaviour
         PauseMenu.SetActive(true);
         Time.timeScale = 0f;
         isPaused = true;
+        FindObjectOfType<CharacterController>().enabled = false;
+        FindObjectOfType<SC_FPSController>().enabled = false;
+        FindObjectOfType<gunController>().enabled = false;
 
     }
 
@@ -57,6 +60,9 @@ public class pauseMenu : MonoBehaviour
         PauseMenu.SetActive(false);
         Time.timeScale = 1f;
         isPaused = false;
+        FindObjectOfType<CharacterController>().enabled = true;
+        FindObjectOfType<SC_FPSController>().enabled = true;
+        FindObjectOfType<gunController>().enabled = true;
 
     }
 
