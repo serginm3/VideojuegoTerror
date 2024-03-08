@@ -5,6 +5,7 @@ using UnityEngine;
 public class keyalmacenscript : Interactor
 {
     public GameObject door; // Reference to the door object
+    public GameObject doorLight;
 
     void Update()
     {
@@ -36,6 +37,12 @@ public class keyalmacenscript : Interactor
 
         // Make the pickup object disappear
         gameObject.SetActive(false);
+
+        if (doorLight != null)
+        {
+            doorLight.SetActive(true);
+
+        }
 
 
     }
