@@ -16,6 +16,7 @@ Material:
   - _METALLICGLOSSMAP
   - _NORMALMAP
   - _PARALLAXMAP
+  - _SPECULARHIGHLIGHTS_OFF
   m_InvalidKeywords:
   - _SPECGLOSSMAP
   m_LightmapFlags: 1
@@ -88,7 +89,7 @@ Material:
     - _Parallax: 0.005
     - _Shininess: 1
     - _SmoothnessTextureChannel: 0
-    - _SpecularHighlights: 1
+    - _SpecularHighlights: 0
     - _SrcBlend: 1
     - _UVSec: 0
     - _ZWrite: 1

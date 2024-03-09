@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 0.053
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.070896395, g: 0.07313738, b: 0.06666412, a: 0.053}
+  m_IndirectSpecularColor: {r: 0.011128276, g: 0.0128180105, b: 0.0154559575, a: 0.053}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -97,7 +97,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: c9cd6e84bde8ddc408ccd51e3bca6071, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: cd1726cb408062b45a0747989c0f45c2, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 5236cf7243126eb49916cb43d9f551e0, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -134,6 +134,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 0b7c8694d193b4d42a96ab5530848efe, type: 3}
       propertyPath: m_Name
       value: FilmProjector
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 0b7c8694d193b4d42a96ab5530848efe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 0b7c8694d193b4d42a96ab5530848efe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -241,6 +245,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ChairSchool
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.11011475
@@ -315,6 +323,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ChairSchool (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0488423
@@ -388,6 +400,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_Name
       value: BulletBoxOpen (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
@@ -616,9 +632,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -3147743578903322996, guid: 459d6d1f27538074fb27271fea27718a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 459d6d1f27538074fb27271fea27718a, type: 3}
       propertyPath: m_Name
       value: SurgeryChair (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 459d6d1f27538074fb27271fea27718a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7587821206314611076, guid: 459d6d1f27538074fb27271fea27718a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -641,6 +669,10 @@ PrefabInstance:
     - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_Name
       value: CanOld_Damaged (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4037751736507588, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -878,6 +910,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOut (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
       value: 4.972237
@@ -1072,6 +1108,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MorgueWheelBed
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 47e3e0dfc06885045b1a68d830cae108, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 47e3e0dfc06885045b1a68d830cae108, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.16201362
@@ -1167,9 +1207,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1798201875}
     m_Modifications:
+    - target: {fileID: 1085674311078598, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349349325325690, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 1565944438511462, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
       propertyPath: m_Name
       value: CaseMetallic (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1565944438511462, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1902630512136534, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4561333288934422, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
       propertyPath: m_LocalScale.x
@@ -1245,6 +1301,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pillar
       objectReference: {fileID: 0}
+    - target: {fileID: 1462239153287606, guid: 13041947284ac9f4bb59546241a85980, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4160544201351488, guid: 13041947284ac9f4bb59546241a85980, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.282852
@@ -1308,6 +1368,22 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 2ccabc4a36b4a1a45a4057a9e88843c3, type: 3}
       propertyPath: m_Name
       value: MedRack
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 2ccabc4a36b4a1a45a4057a9e88843c3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 2ccabc4a36b4a1a45a4057a9e88843c3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 2ccabc4a36b4a1a45a4057a9e88843c3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: 2ccabc4a36b4a1a45a4057a9e88843c3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 2ccabc4a36b4a1a45a4057a9e88843c3, type: 3}
       propertyPath: m_LocalScale.x
@@ -1804,6 +1880,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CanOld_Damaged (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4037751736507588, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.139725
@@ -1985,6 +2065,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 4925aa06dfe2b7f48a7213b94406afb4, type: 3}
       propertyPath: m_Name
       value: Seat
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4925aa06dfe2b7f48a7213b94406afb4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4925aa06dfe2b7f48a7213b94406afb4, type: 3}
       propertyPath: m_LocalScale.x
@@ -2285,6 +2369,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pillow
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4b97ed26bdc498444becc4ce7bc69eaf, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4b97ed26bdc498444becc4ce7bc69eaf, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4860997
@@ -2358,6 +2446,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_Name
       value: Brick (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_LocalScale.x
@@ -2527,6 +2619,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BrickBox (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -2601,6 +2697,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cabinet (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3773252
@@ -2674,6 +2774,18 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
       propertyPath: m_Name
       value: Sofa_Old
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
       propertyPath: m_LocalScale.x
@@ -2854,6 +2966,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Container (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -3028,6 +3144,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CupboardLight_Broken
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f6fe9d0eecf7e244e81236bfea665e9b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f6fe9d0eecf7e244e81236bfea665e9b, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9120749
@@ -3102,6 +3222,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate_Broken
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 6528710eddcf58e4492dc9c27c1c1082, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 6528710eddcf58e4492dc9c27c1c1082, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.8404279
@@ -3175,6 +3299,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
       propertyPath: m_Name
       value: Kettle (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
       propertyPath: m_LocalScale.x
@@ -3361,6 +3489,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOut
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -3542,7 +3674,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &186400312
 Transform:
@@ -3658,7 +3790,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &201876992
 Transform:
@@ -3693,6 +3825,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: dfb93e0a365cc3f4d910741727c05e03, type: 3}
       propertyPath: m_Name
       value: Table (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: dfb93e0a365cc3f4d910741727c05e03, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: dfb93e0a365cc3f4d910741727c05e03, type: 3}
       propertyPath: m_LocalScale.x
@@ -3767,6 +3903,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 38d5153703957664aa7679493b529e36, type: 3}
       propertyPath: m_Name
       value: Sofa_Chair (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 38d5153703957664aa7679493b529e36, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 38d5153703957664aa7679493b529e36, type: 3}
       propertyPath: m_LocalScale.x
@@ -4057,6 +4197,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cabinet
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3773253
@@ -4131,6 +4275,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SurgeryTable
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 0abf158d637d9c549951e4a7e56a55fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 0abf158d637d9c549951e4a7e56a55fe, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.2014348
@@ -4204,6 +4352,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c7e9f0df37476b14abdc05b9d1be2beb, type: 3}
       propertyPath: m_Name
       value: LampWall
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c7e9f0df37476b14abdc05b9d1be2beb, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c7e9f0df37476b14abdc05b9d1be2beb, type: 3}
       propertyPath: m_LocalScale.x
@@ -4384,6 +4536,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GarbageFilthOpen
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 6503cabca04b973458a60a29cb639f9a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 6503cabca04b973458a60a29cb639f9a, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -4563,6 +4719,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Kettle
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.3056538
@@ -4637,6 +4797,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CanOld (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.11394441
@@ -4710,6 +4874,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_Name
       value: Container (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
@@ -4942,6 +5110,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOut (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
       value: 7.125713
@@ -5015,6 +5187,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
       propertyPath: m_Name
       value: Wheel (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
       propertyPath: m_LocalScale.x
@@ -5090,6 +5266,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOpen (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -5164,6 +5344,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heater (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0883224
@@ -5234,9 +5418,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1798201875}
     m_Modifications:
+    - target: {fileID: 1062407804631384, guid: 8f978c5848e19084c9fbc6df0138d2b4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1189824710729598, guid: 8f978c5848e19084c9fbc6df0138d2b4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 1448292466349434, guid: 8f978c5848e19084c9fbc6df0138d2b4, type: 3}
       propertyPath: m_Name
       value: MedRack_V2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448292466349434, guid: 8f978c5848e19084c9fbc6df0138d2b4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1636211306317530, guid: 8f978c5848e19084c9fbc6df0138d2b4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4337983583695168, guid: 8f978c5848e19084c9fbc6df0138d2b4, type: 3}
       propertyPath: m_LocalScale.x
@@ -5594,7 +5794,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 0
 --- !u!4 &344591527
 Transform:
@@ -5685,6 +5885,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sink_V1 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 8910ae1ef2f17f648a5070fc5cd44d9c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 8910ae1ef2f17f648a5070fc5cd44d9c, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.11388427
@@ -5758,6 +5962,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_Name
       value: ChairSchool (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_LocalScale.x
@@ -5938,6 +6146,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Table_Bed
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f2e568ef3620bc84d910a8fec359f5a0, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f2e568ef3620bc84d910a8fec359f5a0, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.8343237
@@ -6011,6 +6223,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_Name
       value: BigShelf
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_LocalScale.x
@@ -6091,7 +6307,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &369125827
 Transform:
@@ -6191,6 +6407,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Container (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -6267,7 +6487,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &369631688
 Transform:
@@ -6368,6 +6588,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WheelChair (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3db535f25818f4c439d2f29837353c6a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3db535f25818f4c439d2f29837353c6a, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4066
@@ -6441,6 +6665,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
       propertyPath: m_Name
       value: Tap (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
       propertyPath: m_LocalScale.x
@@ -6621,6 +6849,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c833e90bb9060764da5ec0e3726bda1a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c833e90bb9060764da5ec0e3726bda1a, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.71722525
@@ -6799,6 +7031,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 75e4cd96f96da5d41bf1e23ed4098dee, type: 3}
       propertyPath: m_Name
       value: Television
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 75e4cd96f96da5d41bf1e23ed4098dee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 75e4cd96f96da5d41bf1e23ed4098dee, type: 3}
       propertyPath: m_LocalScale.x
@@ -6981,7 +7217,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &440938292
 Transform:
@@ -7063,6 +7299,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a9de49b379b5211459f7cd895a89bbb8, type: 3}
       propertyPath: m_Name
       value: Sink (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a9de49b379b5211459f7cd895a89bbb8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7191,6 +7431,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CanOld_Damaged (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4037751736507588, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 19.497604
@@ -7253,6 +7497,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CanOld_Damaged (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4037751736507588, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.7044525
@@ -7314,6 +7562,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: a037ddb2ce204b249a720efdf6512435, type: 3}
       propertyPath: m_Name
       value: Barracks
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a037ddb2ce204b249a720efdf6512435, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a037ddb2ce204b249a720efdf6512435, type: 3}
       propertyPath: m_LocalScale.x
@@ -7385,6 +7637,46 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1798201875}
     m_Modifications:
+    - target: {fileID: 111878838690141107, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 575776242682167633, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 643600164781271387, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 667299939140033574, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 706550940371614008, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 778335969434451408, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 933429377125203779, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1020476762272049916, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1038435536194695379, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1262326699406468053, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 1539481679264539993, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.6452
@@ -7437,9 +7729,121 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1586124843021015981, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1774119781638644407, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2168068442106150883, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
       propertyPath: m_Name
       value: monster_scavenger_Skin_Red
+      objectReference: {fileID: 0}
+    - target: {fileID: 2168068442106150883, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2513138530070425341, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2566901666830382348, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2873996455730691042, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2971744516964669778, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 3050581359816106569, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 3540908175771052786, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 3784834687737887855, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 4782355077152408252, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5246848464741879574, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5561304578925235139, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5612974930641321982, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5725547478073860254, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5975485257344614793, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6048071532150762027, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6083757530951309311, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6090824310543294733, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6400602336193940003, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6443479934052965202, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6640761952256827391, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7180864888310535154, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7408023774511567033, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7411873292934290377, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7756677154064858042, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8311924773174757819, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8701867285220952409, guid: 4ba5cbea767d9b54eb7a655b769517da, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7468,7 +7872,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &473366267
 Transform:
@@ -7568,6 +7972,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TableKitchen
       objectReference: {fileID: 0}
+    - target: {fileID: 1940512410417770, guid: 796f3aaf30897034195e4f951183b248, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4977818461421110, guid: 796f3aaf30897034195e4f951183b248, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.6187
@@ -7641,6 +8049,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 69f7c30f3ddce4e44aefc10a953425fd, type: 3}
       propertyPath: m_Name
       value: ChairOffice
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 69f7c30f3ddce4e44aefc10a953425fd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 69f7c30f3ddce4e44aefc10a953425fd, type: 3}
       propertyPath: m_LocalScale.x
@@ -7721,6 +8133,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Box_V2 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c290d518b8a8cfd4e9fa892bcfe9d730, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c290d518b8a8cfd4e9fa892bcfe9d730, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5462065
@@ -7794,6 +8210,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_Name
       value: CanOld (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_LocalScale.x
@@ -8031,6 +8451,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOut (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -8110,6 +8534,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pillar (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 91b7d431707605143aa901bee75cf344, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.1246765
@@ -8183,6 +8619,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_Name
       value: Container
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
@@ -8363,6 +8803,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Crutches (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1359669688954358, guid: 2e679ac81ad6ebb499ab066d0d4ddb05, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4818302672216962, guid: 2e679ac81ad6ebb499ab066d0d4ddb05, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5808492
@@ -8432,6 +8876,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_Name
       value: BigShelf (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_LocalScale.x
@@ -8611,6 +9059,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
       propertyPath: m_Name
       value: Heater (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
       propertyPath: m_LocalScale.x
@@ -8896,6 +9348,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BarrelGrey (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4160249
@@ -9075,6 +9531,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chairs (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: b35ede3f6b50e484dba8c82382fc7bfc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: b35ede3f6b50e484dba8c82382fc7bfc, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3084102
@@ -9148,6 +9608,18 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 91b7d431707605143aa901bee75cf344, type: 3}
       propertyPath: m_Name
       value: Pillar (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 91b7d431707605143aa901bee75cf344, type: 3}
       propertyPath: m_LocalScale.x
@@ -9226,7 +9698,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &574261655
 Transform:
@@ -9255,13 +9727,13 @@ Light:
   m_Type: 2
   m_Shape: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 2.38
+  m_Intensity: 2
   m_Range: 16.8
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 1
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -9294,7 +9766,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 2
+  m_Lightmapping: 1
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
@@ -9422,6 +9894,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Statue
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 625199046ab33c044ba0fd5772bb7ffe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 625199046ab33c044ba0fd5772bb7ffe, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.11573116
@@ -9496,6 +9972,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pallet (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7999616
@@ -9569,6 +10049,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_Name
       value: Cabinet (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_LocalScale.x
@@ -9749,6 +10233,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BarrelGrey (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4160249
@@ -9828,7 +10316,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &608362473
 Transform:
@@ -9927,6 +10415,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_Name
       value: Brick (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_LocalScale.x
@@ -10179,6 +10671,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Box_V2 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1050290127053890, guid: 140cc98f01ed4344a89a50d8f1db3049, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4655206084314594, guid: 140cc98f01ed4344a89a50d8f1db3049, type: 3}
       propertyPath: m_LocalScale.x
       value: 4.7123
@@ -10252,6 +10748,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 6825062feb9526b4b83f1f6d373ec35b, type: 3}
       propertyPath: m_Name
       value: CurtainsMedic
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 6825062feb9526b4b83f1f6d373ec35b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 6825062feb9526b4b83f1f6d373ec35b, type: 3}
       propertyPath: m_LocalScale.x
@@ -10361,6 +10861,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_Name
       value: Brick (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_LocalScale.x
@@ -10541,6 +11045,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TiledBrick11 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 1615226e221b6a545985ec9c1f403343, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 1615226e221b6a545985ec9c1f403343, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -10679,6 +11187,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Key entrance
       objectReference: {fileID: 0}
+    - target: {fileID: 8849113472238376109, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10801,6 +11313,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tap (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.16558756
@@ -10874,6 +11390,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 3db535f25818f4c439d2f29837353c6a, type: 3}
       propertyPath: m_Name
       value: WheelChair
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3db535f25818f4c439d2f29837353c6a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3db535f25818f4c439d2f29837353c6a, type: 3}
       propertyPath: m_LocalScale.x
@@ -11174,6 +11694,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wheel (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9675
@@ -11247,6 +11771,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: b35ede3f6b50e484dba8c82382fc7bfc, type: 3}
       propertyPath: m_Name
       value: Chairs
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: b35ede3f6b50e484dba8c82382fc7bfc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: b35ede3f6b50e484dba8c82382fc7bfc, type: 3}
       propertyPath: m_LocalScale.x
@@ -11328,7 +11856,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &704451511
 Transform:
@@ -11443,6 +11971,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BigShelf (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0972
@@ -11516,6 +12048,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_Name
       value: BulletBoxOpen (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
@@ -11696,6 +12232,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Barracks2
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3c71554aa4b132342a5923e5b2cf60ca, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3c71554aa4b132342a5923e5b2cf60ca, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.1197
@@ -11845,7 +12385,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &735670045
 Transform:
@@ -12085,6 +12625,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cabinet (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3773253
@@ -12207,9 +12751,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4474797950045518312, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 129977550234810152, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
       propertyPath: m_Name
       value: Sofa (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5684925166186123678, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12232,6 +12792,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
       propertyPath: m_Name
       value: GarbageFilth (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
       propertyPath: m_LocalScale.x
@@ -12427,6 +12991,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SurgeryWheelBad
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 1aa309bb4ababf049812973c622fef79, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 1aa309bb4ababf049812973c622fef79, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4471786
@@ -12500,6 +13068,18 @@ PrefabInstance:
     - target: {fileID: 100000, guid: a190d0adaa92bb841aaaa5e1ea4b65d1, type: 3}
       propertyPath: m_Name
       value: Antlers_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a190d0adaa92bb841aaaa5e1ea4b65d1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: a190d0adaa92bb841aaaa5e1ea4b65d1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: a190d0adaa92bb841aaaa5e1ea4b65d1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a190d0adaa92bb841aaaa5e1ea4b65d1, type: 3}
       propertyPath: m_LocalScale.x
@@ -12680,6 +13260,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CanOld
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9527866
@@ -12753,6 +13337,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_Name
       value: BulletBoxOpen (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
@@ -12828,6 +13416,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BarrelGrey (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.2111332
@@ -12901,6 +13493,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 47e3e0dfc06885045b1a68d830cae108, type: 3}
       propertyPath: m_Name
       value: MorgueWheelBed (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 47e3e0dfc06885045b1a68d830cae108, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 47e3e0dfc06885045b1a68d830cae108, type: 3}
       propertyPath: m_LocalScale.x
@@ -12976,6 +13572,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CanOld (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9527866
@@ -13049,6 +13649,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_Name
       value: BrickBox (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_LocalScale.x
@@ -13228,6 +13832,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 2b6c7090b9fc0a34aaf43d7c52f9c989, type: 3}
       propertyPath: m_Name
       value: Shelter
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 2b6c7090b9fc0a34aaf43d7c52f9c989, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 2b6c7090b9fc0a34aaf43d7c52f9c989, type: 3}
       propertyPath: m_LocalScale.x
@@ -13618,6 +14226,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TableSmall (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.045003664
@@ -13691,6 +14303,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 3c71554aa4b132342a5923e5b2cf60ca, type: 3}
       propertyPath: m_Name
       value: Barracks2 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3c71554aa4b132342a5923e5b2cf60ca, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3c71554aa4b132342a5923e5b2cf60ca, type: 3}
       propertyPath: m_LocalScale.x
@@ -13766,72 +14382,148 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 227261065091739795, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 629862966425563249, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1171246289519477360, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1171246289519477360, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1748474301334612536, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1748474301334612536, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2101717380807321971, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101717380807321971, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2105461346185011715, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2105461346185011715, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2476331969781039850, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 2476331969781039850, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2490363400504500888, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2490363400504500888, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2537738140395893737, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2537738140395893737, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2867916938021135925, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2867916938021135925, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2885483062267630561, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 2885483062267630561, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2957011881052469315, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2957011881052469315, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3414483871450716359, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3414483871450716359, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3425413787049799221, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3425413787049799221, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3689809754623817436, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3689809754623817436, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3787916056406268244, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787916056406268244, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3891409664770672180, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3891409664770672180, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3947936694656201225, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3947936694656201225, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4159650502400113526, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4159650502400113526, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5319137617816487539, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
@@ -13846,28 +14538,60 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5388433485603918648, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5720193392559818149, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5720193392559818149, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5886641324658367363, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5886641324658367363, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5969973659463655576, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5969973659463655576, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6375740250763398342, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6414300837640673079, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6414300837640673079, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6631029290168140328, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6631029290168140328, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7168228707171130237, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7168228707171130237, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7332160187267655823, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
@@ -13886,12 +14610,24 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7346176177517184553, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7665397032738937375, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7665397032738937375, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7919393753864954471, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7919393753864954471, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7978422385385217171, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
@@ -13938,36 +14674,72 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8154170636125422618, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8226518353031758066, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8226518353031758066, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8261540496060786156, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8261540496060786156, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8289680495924105361, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8289680495924105361, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8470454045078128921, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8470454045078128921, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8488490043443630902, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 8488490043443630902, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8579480021991147145, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8579480021991147145, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8820620631585565305, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8820620631585565305, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8942402819337484443, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8942402819337484443, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -14348,6 +15120,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOut (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
       value: 5.6315556
@@ -14470,6 +15246,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_Name
       value: BigShelf (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_LocalScale.x
@@ -14650,6 +15430,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOpen (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -14723,6 +15507,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_Name
       value: BigShelf (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_LocalScale.x
@@ -14798,6 +15586,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Box_V1
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c971740110bfabe49baeb4d506c796b0, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c971740110bfabe49baeb4d506c796b0, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.09022059
@@ -14871,6 +15663,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_Name
       value: BarrelGrey (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_LocalScale.x
@@ -14948,7 +15744,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &998329820
 Transform:
@@ -15042,6 +15838,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TV_Retro
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: acefbd5184cbbca49b430b32c444ccee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15063,6 +15863,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 7594d32dfcff1044dbdbeca679db80bc, type: 3}
       propertyPath: m_Name
       value: Hangar
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 7594d32dfcff1044dbdbeca679db80bc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 7594d32dfcff1044dbdbeca679db80bc, type: 3}
       propertyPath: m_LocalScale.x
@@ -15137,6 +15941,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_Name
       value: CanOld (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_LocalScale.x
@@ -15268,6 +16076,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_Name
       value: BigShelf (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_LocalScale.x
@@ -15447,6 +16259,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: b5761a5ae9af23c49925ec69760ad5e9, type: 3}
       propertyPath: m_Name
       value: Bath
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: b5761a5ae9af23c49925ec69760ad5e9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: b5761a5ae9af23c49925ec69760ad5e9, type: 3}
       propertyPath: m_LocalScale.x
@@ -15629,7 +16445,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1031567399
 Transform:
@@ -15976,6 +16792,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TableWhite
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.18621764
@@ -16155,6 +16975,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SurgeryTable (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 0abf158d637d9c549951e4a7e56a55fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 0abf158d637d9c549951e4a7e56a55fe, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7071
@@ -16228,6 +17052,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_Name
       value: BulletBoxOut (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
@@ -16303,6 +17131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TableSmall (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4842443
@@ -16377,6 +17209,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chandelier
       objectReference: {fileID: 0}
+    - target: {fileID: 1877608342894014, guid: fc9c58f21e7a1f24197eae26baeee04b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4360043509953530, guid: fc9c58f21e7a1f24197eae26baeee04b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.4600067
@@ -16438,6 +17274,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: ac4aa96559b78204493e1b3753e8a045, type: 3}
       propertyPath: m_Name
       value: TableOffice
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: ac4aa96559b78204493e1b3753e8a045, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: ac4aa96559b78204493e1b3753e8a045, type: 3}
       propertyPath: m_LocalScale.x
@@ -16617,6 +17457,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
       propertyPath: m_Name
       value: Heater
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
       propertyPath: m_LocalScale.x
@@ -16849,6 +17693,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SurgeryLamp
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 53e8bdd2b42947343bb10c5c50c43c09, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16936,6 +17784,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Keyboard (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 873633a15c0b1d34cae65552ce3620fa, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 873633a15c0b1d34cae65552ce3620fa, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.05275899
@@ -17009,6 +17861,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
       propertyPath: m_Name
       value: TableWhite (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
       propertyPath: m_LocalScale.x
@@ -17189,6 +18045,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bathroom_Shower
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e319fe3539cef824a957717ee5b3d6bf, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e319fe3539cef824a957717ee5b3d6bf, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.17509767
@@ -17259,9 +18119,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1798201875}
     m_Modifications:
+    - target: {fileID: 1085674311078598, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349349325325690, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 1565944438511462, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
       propertyPath: m_Name
       value: CaseMetallic
+      objectReference: {fileID: 0}
+    - target: {fileID: 1565944438511462, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1902630512136534, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4561333288934422, guid: 04ae48206d5646c44a99cb799d328299, type: 3}
       propertyPath: m_LocalScale.x
@@ -17337,6 +18213,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BrickBox (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -17410,6 +18290,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 38d5153703957664aa7679493b529e36, type: 3}
       propertyPath: m_Name
       value: Sofa_Chair (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 38d5153703957664aa7679493b529e36, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 38d5153703957664aa7679493b529e36, type: 3}
       propertyPath: m_LocalScale.x
@@ -17491,7 +18375,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1103400562
 Transform:
@@ -17609,7 +18493,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1105561706
 Transform:
@@ -17637,6 +18521,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_Name
       value: Cabinet (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_LocalScale.x
@@ -17824,7 +18712,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1122876272
 Transform:
@@ -18029,6 +18917,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TableSmall (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.6721134
@@ -18108,7 +19000,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1134827586
 Transform:
@@ -18210,6 +19102,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sink_V1
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 8910ae1ef2f17f648a5070fc5cd44d9c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 8910ae1ef2f17f648a5070fc5cd44d9c, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.1550049
@@ -18283,6 +19179,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_Name
       value: Cabinet (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_LocalScale.x
@@ -18675,7 +19575,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1146784090
 Transform:
@@ -18712,6 +19612,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
       propertyPath: m_Name
       value: TableWhite
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 657cb063d561a074b93ff1142e9f70f1, type: 3}
       propertyPath: m_LocalScale.x
@@ -18787,6 +19691,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOpen (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -18855,6 +19763,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_Name
       value: BulletBoxOpen (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
@@ -19035,6 +19947,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CanOld_Damaged (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4037751736507588, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 15.210449
@@ -19100,7 +20016,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1179014696
 Transform:
@@ -19191,6 +20107,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Crutches
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.8789893
@@ -19264,6 +20184,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_Name
       value: Pallet (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_LocalScale.x
@@ -19475,7 +20399,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1194143152
 Transform:
@@ -19616,6 +20540,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BarrelGrey
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4160249
@@ -19689,6 +20617,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_Name
       value: CanOld (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_LocalScale.x
@@ -20111,6 +21043,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 735670045}
     m_Modifications:
+    - target: {fileID: -9128338184565503468, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -8879836025433737164, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.8827
@@ -20163,13 +21103,57 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8359301758263211908, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: b73242de057410c43a0b8a665fe3d024, type: 2}
+    - target: {fileID: -8100871725459298043, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -6209462699952241268, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -5382532344329337894, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -5120878462217398236, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -4842505686839359103, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -4017884649475607810, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -2525588262495521051, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -1287434161335067466, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 899526914869745104, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 7fe3ed416588deb4dad74275b5fca42e, type: 2}
+      objectReference: {fileID: 2100000, guid: b73242de057410c43a0b8a665fe3d024, type: 2}
     - target: {fileID: 919132149155446097, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
       propertyPath: m_Name
       value: aaaGeneral
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1486661543501798017, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1889618510729499174, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20207,10 +21191,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: 1993628336920159203, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2404782307061922505, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2849407563728903920, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 3867538119931722685, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: dcfeee8929325bb4889b46f476a9f7a9, type: 2}
+    - target: {fileID: 3946009059123624760, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5421266479977103931, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: -3997264483441166737, guid: d0fe3026e83463345aae4a410673c53f, type: 3}
@@ -20274,6 +21278,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_Name
       value: Pallet (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_LocalScale.x
@@ -20408,6 +21416,10 @@ PrefabInstance:
     - target: {fileID: 237088178896001782, guid: 4ccf343fa9ac7e34da330dfa7ebbddab, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 237088178896001782, guid: 4ccf343fa9ac7e34da330dfa7ebbddab, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3962109229205175217, guid: 4ccf343fa9ac7e34da330dfa7ebbddab, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -20558,6 +21570,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tap
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.16558757
@@ -20632,6 +21648,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: FPSPlayer
       objectReference: {fileID: 0}
+    - target: {fileID: 3136406207843101571, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3136406207843101571, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.29
+      objectReference: {fileID: 0}
+    - target: {fileID: 3947467780836374546, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 5445439a140c81c4db4ff330d6d87b59, type: 2}
+    - target: {fileID: 3947467780836374546, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 5606715244894955922, guid: 5445439a140c81c4db4ff330d6d87b59, type: 2}
+    - target: {fileID: 3947467780836374546, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.x
       value: 90.709
@@ -20672,6 +21708,42 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4355029651526389560, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_ReceiveShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495343360995494213, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495343360995494213, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495343360995494213, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495343360995494213, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_DrawHalo
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4495343360995494213, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4951646320382045081, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_ReceiveShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6417405523104437499, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_ReceiveShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6599349604293579808, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_ReceiveShadows
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20688,6 +21760,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_Name
       value: BulletBoxOut (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
@@ -20763,6 +21839,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Container (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -20836,6 +21916,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 13a3d6199279ded44b933d0d10712387, type: 3}
       propertyPath: m_Name
       value: Tower
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 13a3d6199279ded44b933d0d10712387, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 13a3d6199279ded44b933d0d10712387, type: 3}
       propertyPath: m_LocalScale.x
@@ -20911,6 +21995,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pallet (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.435151
@@ -20984,6 +22072,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
       propertyPath: m_Name
       value: Heater
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f11bf7a9bb8ca404381a4495268b9a9e, type: 3}
       propertyPath: m_LocalScale.x
@@ -21169,6 +22261,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CupboardLight
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a55bd99a84c5ccc4685172b4ce57a742, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a55bd99a84c5ccc4685172b4ce57a742, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9120749
@@ -21242,6 +22338,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
       propertyPath: m_Name
       value: Crutches (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
       propertyPath: m_LocalScale.x
@@ -21533,7 +22633,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1321813874
 Transform:
@@ -21753,6 +22853,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Mug
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 11d5a43bddd6b9b439b31db95a45a8b7, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 11d5a43bddd6b9b439b31db95a45a8b7, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.100716025
@@ -21879,6 +22983,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sink
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a9de49b379b5211459f7cd895a89bbb8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21980,7 +23088,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1347225606
 Transform:
@@ -22093,6 +23201,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 1548644dae207a741bb0a02d144d8b74, type: 3}
       propertyPath: m_Name
       value: Ladder
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 1548644dae207a741bb0a02d144d8b74, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 1548644dae207a741bb0a02d144d8b74, type: 3}
       propertyPath: m_LocalScale.x
@@ -22216,9 +23328,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -3147743578903322996, guid: 02d51e6d09ce36642a8f59accc8a7c94, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 02d51e6d09ce36642a8f59accc8a7c94, type: 3}
       propertyPath: m_Name
       value: SurgeryBed
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 02d51e6d09ce36642a8f59accc8a7c94, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 4668960039654465684, guid: 02d51e6d09ce36642a8f59accc8a7c94, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7664094235658698666, guid: 02d51e6d09ce36642a8f59accc8a7c94, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -22241,6 +23369,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_Name
       value: BulletBoxOut (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
@@ -22369,9 +23501,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4474797950045518312, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 129977550234810152, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
       propertyPath: m_Name
       value: Sofa (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5684925166186123678, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -22394,6 +23542,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c290d518b8a8cfd4e9fa892bcfe9d730, type: 3}
       propertyPath: m_Name
       value: Box_V2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c290d518b8a8cfd4e9fa892bcfe9d730, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c290d518b8a8cfd4e9fa892bcfe9d730, type: 3}
       propertyPath: m_LocalScale.x
@@ -22521,6 +23673,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SurgeryLamp (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 53e8bdd2b42947343bb10c5c50c43c09, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22542,6 +23698,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_Name
       value: ChairSchool (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_LocalScale.x
@@ -22721,6 +23881,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_Name
       value: CanOld (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: d0ab8dd36f22162418f329eaed161d4a, type: 3}
       propertyPath: m_LocalScale.x
@@ -23011,6 +24175,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Carpet
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cafbcd9292bb99a4fbac4e5592e69a0c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cafbcd9292bb99a4fbac4e5592e69a0c, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3954132
@@ -23284,6 +24452,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Container (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -23406,6 +24578,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pillar (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 91b7d431707605143aa901bee75cf344, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 91b7d431707605143aa901bee75cf344, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.1246765
@@ -23479,6 +24663,10 @@ PrefabInstance:
     - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_Name
       value: CanOld_Damaged (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4037751736507588, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -23857,6 +25045,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GarbageFilth
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -24040,6 +25232,10 @@ PrefabInstance:
     - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_Name
       value: CanOld_Damaged (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1548659896368684, guid: a87dd23a0510278409781030772717e1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4037751736507588, guid: a87dd23a0510278409781030772717e1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24241,6 +25437,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BarrelGrey (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4160249
@@ -24314,6 +25514,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: b9d895c6e77cce64cb87e152f9b9917a, type: 3}
       propertyPath: m_Name
       value: Board
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: b9d895c6e77cce64cb87e152f9b9917a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: b9d895c6e77cce64cb87e152f9b9917a, type: 3}
       propertyPath: m_LocalScale.x
@@ -24530,9 +25734,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4474797950045518312, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 129977550234810152, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
       propertyPath: m_Name
       value: Sofa (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5684925166186123678, guid: 6c3dc8221f45be0428272a3af6ac3311, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24555,6 +25775,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 6528710eddcf58e4492dc9c27c1c1082, type: 3}
       propertyPath: m_Name
       value: Plate_Broken (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 6528710eddcf58e4492dc9c27c1c1082, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 6528710eddcf58e4492dc9c27c1c1082, type: 3}
       propertyPath: m_LocalScale.x
@@ -24630,6 +25854,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Brick (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7353
@@ -24703,6 +25931,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_Name
       value: Pallet
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: af7c0ef8f213c984d8b0ba2643c5addf, type: 3}
       propertyPath: m_LocalScale.x
@@ -24993,6 +26225,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOut (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
       value: 4.972237
@@ -25061,6 +26297,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_Name
       value: BigShelf (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c32ce9c3e63df0d45ac0b666ec6aad42, type: 3}
       propertyPath: m_LocalScale.x
@@ -25135,6 +26375,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 17498f638ad3eb042b62190a076bf3bd, type: 3}
       propertyPath: m_Name
       value: CanOld_Damaged
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 17498f638ad3eb042b62190a076bf3bd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 17498f638ad3eb042b62190a076bf3bd, type: 3}
       propertyPath: m_LocalScale.x
@@ -25384,6 +26628,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SurgeryTable (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 0abf158d637d9c549951e4a7e56a55fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 0abf158d637d9c549951e4a7e56a55fe, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7071002
@@ -25563,6 +26811,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BrickBox (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -25636,6 +26888,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db8398d70f658f140bb5798d9042e9e6, type: 3}
       propertyPath: m_Name
       value: Tank_V2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db8398d70f658f140bb5798d9042e9e6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db8398d70f658f140bb5798d9042e9e6, type: 3}
       propertyPath: m_LocalScale.x
@@ -25711,6 +26967,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOpen
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -25784,6 +27044,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: f6fe9d0eecf7e244e81236bfea665e9b, type: 3}
       propertyPath: m_Name
       value: CupboardLight_Broken (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f6fe9d0eecf7e244e81236bfea665e9b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f6fe9d0eecf7e244e81236bfea665e9b, type: 3}
       propertyPath: m_LocalScale.x
@@ -25964,6 +27228,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOpen (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -26097,6 +27365,10 @@ PrefabInstance:
     - target: {fileID: 237088178896001782, guid: 4ccf343fa9ac7e34da330dfa7ebbddab, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 237088178896001782, guid: 4ccf343fa9ac7e34da330dfa7ebbddab, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3962109229205175217, guid: 4ccf343fa9ac7e34da330dfa7ebbddab, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -26252,6 +27524,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BulletBoxOpen (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: cc1f261dd9facc14cacccf1e9ca871f1, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.823327
@@ -26328,7 +27604,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1675710643
 Transform:
@@ -26356,6 +27632,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_Name
       value: ChairSchool (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 3034d06cd370d074cb40a9832536dd2d, type: 3}
       propertyPath: m_LocalScale.x
@@ -26593,6 +27873,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tap (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4bbd1a409d9e52345857d486bfaaad4c, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.16558757
@@ -26666,6 +27950,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_Name
       value: BarrelGrey (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 32c1dcbc53f148e4f8055d4b2f29f606, type: 3}
       propertyPath: m_LocalScale.x
@@ -26915,6 +28203,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sofa_Chair
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 38d5153703957664aa7679493b529e36, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 38d5153703957664aa7679493b529e36, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7680254
@@ -27108,6 +28400,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_Name
       value: BulletBoxOut (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
@@ -27400,6 +28696,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Toilet
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 370c3797211c1a74687c893be79c46c6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 370c3797211c1a74687c893be79c46c6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.11839072
@@ -27473,6 +28773,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_Name
       value: Brick
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_LocalScale.x
@@ -27722,6 +29026,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bathroom_ToiletsWall
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 0f304a07c938e6c4babe95098ea5b71c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 0f304a07c938e6c4babe95098ea5b71c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 0f304a07c938e6c4babe95098ea5b71c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 0f304a07c938e6c4babe95098ea5b71c, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.1341885
@@ -27795,6 +29111,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_Name
       value: Container (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
@@ -28187,7 +29507,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1798201875
 Transform:
@@ -28327,6 +29647,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GarbageFilth (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -28400,6 +29724,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_Name
       value: Cabinet (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 703c608db1b122a4a854ff9e24f213fe, type: 3}
       propertyPath: m_LocalScale.x
@@ -28588,6 +29916,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ChairSchool (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 1417447832766372, guid: 34d35c80e2a93d241867be5cee4ac2e7, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4897939641224740, guid: 34d35c80e2a93d241867be5cee4ac2e7, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.909988
@@ -28649,6 +29981,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_Name
       value: BulletBoxOut (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
@@ -28723,6 +30059,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_Name
       value: BrickBox
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_LocalScale.x
@@ -28903,6 +30243,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tank
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 381dbfd31f4f27448a9d986738666068, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 381dbfd31f4f27448a9d986738666068, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.47485402
@@ -28976,6 +30320,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
       propertyPath: m_Name
       value: Crutches (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: ce49dfa45a2393c4dada229d22e6ea88, type: 3}
       propertyPath: m_LocalScale.x
@@ -29051,6 +30399,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Mug
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 11d5a43bddd6b9b439b31db95a45a8b7, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 11d5a43bddd6b9b439b31db95a45a8b7, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.551129
@@ -29124,6 +30476,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db8398d70f658f140bb5798d9042e9e6, type: 3}
       propertyPath: m_Name
       value: Tank_V2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db8398d70f658f140bb5798d9042e9e6, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db8398d70f658f140bb5798d9042e9e6, type: 3}
       propertyPath: m_LocalPosition.x
@@ -29517,6 +30873,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Container (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: e234f8398adc82a48929b7a0963d4758, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -29593,7 +30953,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1918248646
 Transform:
@@ -29733,7 +31093,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1932817112
 Transform:
@@ -29744,7 +31104,7 @@ Transform:
   m_GameObject: {fileID: 1932817111}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.722, y: 3.164, z: 51.715}
+  m_LocalPosition: {x: -14.478, y: 3.164, z: 51.715}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -29768,7 +31128,7 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -29823,6 +31183,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 873633a15c0b1d34cae65552ce3620fa, type: 3}
       propertyPath: m_Name
       value: Keyboard
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 873633a15c0b1d34cae65552ce3620fa, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 873633a15c0b1d34cae65552ce3620fa, type: 3}
       propertyPath: m_LocalScale.x
@@ -29898,6 +31262,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ChairSchool
       objectReference: {fileID: 0}
+    - target: {fileID: 1417447832766372, guid: 34d35c80e2a93d241867be5cee4ac2e7, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4897939641224740, guid: 34d35c80e2a93d241867be5cee4ac2e7, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.797989
@@ -29959,6 +31327,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 11d5a43bddd6b9b439b31db95a45a8b7, type: 3}
       propertyPath: m_Name
       value: Mug (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 11d5a43bddd6b9b439b31db95a45a8b7, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 11d5a43bddd6b9b439b31db95a45a8b7, type: 3}
       propertyPath: m_LocalScale.x
@@ -30036,7 +31408,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1938548163
 Transform:
@@ -30156,6 +31528,10 @@ PrefabInstance:
     - target: {fileID: 1355075929405440, guid: 18928fa7348222d4abf4088536903754, type: 3}
       propertyPath: m_Name
       value: SurgeryTable
+      objectReference: {fileID: 0}
+    - target: {fileID: 1355075929405440, guid: 18928fa7348222d4abf4088536903754, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4172245151638776, guid: 18928fa7348222d4abf4088536903754, type: 3}
       propertyPath: m_LocalScale.x
@@ -30742,6 +32118,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Key
       objectReference: {fileID: 0}
+    - target: {fileID: 8849113472238376109, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -30868,6 +32248,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_Name
       value: BulletBoxOut (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db9c3d48a82463141b1df2f05c27fedc, type: 3}
       propertyPath: m_LocalScale.x
@@ -31048,6 +32432,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sofa_Old (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 1f7eade45a6c3084d927b644aa53d7a3, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7348422
@@ -31122,6 +32518,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ChairLeather
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: f22ee7c6c780e624aabb2458639b2551, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: f22ee7c6c780e624aabb2458639b2551, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7159
@@ -31184,6 +32584,100 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: f22ee7c6c780e624aabb2458639b2551, type: 3}
   m_PrefabInstance: {fileID: 2003845374}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2014634602
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2014634604}
+  - component: {fileID: 2014634603}
+  m_Layer: 0
+  m_Name: Directional Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &2014634603
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014634602}
+  m_Enabled: 1
+  serializedVersion: 10
+  m_Type: 1
+  m_Shape: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize: 10
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 2
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+--- !u!4 &2014634604
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014634602}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.046168648, y: 0.99859506, z: -0.02600188, w: -0.0005977545}
+  m_LocalPosition: {x: 24.028282, y: 23.5, z: 34.230473}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 2.98, y: 179.931, z: -5.296}
 --- !u!1001 &2020845145
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -31195,6 +32689,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
       propertyPath: m_Name
       value: Wheel (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
       propertyPath: m_LocalScale.x
@@ -31270,6 +32768,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wheel
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 4f5b8e790e6196e46b7b5107d96f81f4, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9674999
@@ -31344,6 +32846,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Brick (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 7d79216edd122354189103fdc5615750, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 7d79216edd122354189103fdc5615750, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.7353001
@@ -31417,6 +32923,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
       propertyPath: m_Name
       value: TableSmall
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a17aafa35ac34bf488bf4c9d13224886, type: 3}
       propertyPath: m_LocalScale.x
@@ -31672,7 +33182,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &2060291204
 BoxCollider:
@@ -31891,6 +33401,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate_Broken (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1151003564179776, guid: 045213b78a20cdf45a1e502386562c62, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 4369389017669678, guid: 045213b78a20cdf45a1e502386562c62, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.686356
@@ -31949,9 +33463,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 186400312}
     m_Modifications:
+    - target: {fileID: 100000, guid: 5505093148bb01e43a6138a8bd393f7f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 100002, guid: 5505093148bb01e43a6138a8bd393f7f, type: 3}
       propertyPath: m_Name
       value: MedRack_V2
+      objectReference: {fileID: 0}
+    - target: {fileID: 100002, guid: 5505093148bb01e43a6138a8bd393f7f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 5505093148bb01e43a6138a8bd393f7f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: 5505093148bb01e43a6138a8bd393f7f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400002, guid: 5505093148bb01e43a6138a8bd393f7f, type: 3}
       propertyPath: m_LocalScale.x
@@ -32026,6 +33556,10 @@ PrefabInstance:
     - target: {fileID: 1512313210066636, guid: 35112c5b9d4e2824c89fc84871821e97, type: 3}
       propertyPath: m_Name
       value: Mattress
+      objectReference: {fileID: 0}
+    - target: {fileID: 1512313210066636, guid: 35112c5b9d4e2824c89fc84871821e97, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4726188716898222, guid: 35112c5b9d4e2824c89fc84871821e97, type: 3}
       propertyPath: m_LocalScale.x
@@ -32106,6 +33640,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GarbageFilth (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 9f1c38ef40e11be4c879223738c59471, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -32179,6 +33717,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: a55bd99a84c5ccc4685172b4ce57a742, type: 3}
       propertyPath: m_Name
       value: CupboardLight (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: a55bd99a84c5ccc4685172b4ce57a742, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: a55bd99a84c5ccc4685172b4ce57a742, type: 3}
       propertyPath: m_LocalScale.x
@@ -32358,6 +33900,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_Name
       value: BrickBox (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c6762348a9b383949bc627cad65e5390, type: 3}
       propertyPath: m_LocalScale.x
@@ -32610,6 +34156,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: dfb93e0a365cc3f4d910741727c05e03, type: 3}
       propertyPath: m_Name
       value: Table
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: dfb93e0a365cc3f4d910741727c05e03, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: dfb93e0a365cc3f4d910741727c05e03, type: 3}
       propertyPath: m_LocalScale.x
@@ -33029,3 +34579,4 @@ SceneRoots:
   - {fileID: 1716276142}
   - {fileID: 196854300}
   - {fileID: 63816203}
+  - {fileID: 2014634604}
