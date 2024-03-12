@@ -6,8 +6,8 @@ using UnityEngine;
 
 public class AscensorController : Interactor
 {
-    
 
+    public GameObject positionObject;
     public override void Looking()
     {
         //Debug.Log("Trapdoor");
@@ -32,7 +32,7 @@ public class AscensorController : Interactor
         GameObject player = GameObject.Find("FPSPlayer");
 
         player.GetComponent<CharacterController>().enabled = false;
-        player.transform.position = new Vector3(191.12f, -11.06f, 50.167f);
+        player.transform.position = positionObject.transform.position;
         player.GetComponent<CharacterController>().enabled = true;
 
     }
