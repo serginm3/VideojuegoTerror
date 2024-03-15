@@ -3,10 +3,11 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class HPController : MonoBehaviour
 {
-    int Hp = 3;
+    int Hp = 5;
     TextMeshProUGUI HpUI;
     // Start is called before the first frame update
     void Start()
@@ -22,6 +23,14 @@ public class HPController : MonoBehaviour
         HpUI.text = "HP: " + Hp;
         switch (Hp)
         {
+            case 5:
+                // code block
+                HpUI.color = Color.green;
+                break;
+            case 4:
+                // code block
+                HpUI.color = Color.green;
+                break;
             case 3:
                 // code block
                 HpUI.color = Color.green;
@@ -38,6 +47,9 @@ public class HPController : MonoBehaviour
                 // Mueres
                 if (Hp <= 0){
                     HpUI.text = "Muerto";
+                    Time.timeScale = 1f;
+                    SceneManager.LoadScene("Menu");
+                    Cursor.lockState = CursorLockMode.None;
                 }
                 break;
         }
