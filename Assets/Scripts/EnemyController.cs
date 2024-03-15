@@ -9,9 +9,11 @@ public class EnemyController : MonoBehaviour
     public Transform target;
     private NavMeshAgent agent;
     public string state = "patrol";
+    private Animator anim;
     private void Start()
     {
         agent = GetComponent<NavMeshAgent>();
+        anim = GetComponent<Animator>();
     }
     void FollowPlayer()
     {
@@ -25,6 +27,9 @@ public class EnemyController : MonoBehaviour
     {
         agent.isStopped = true;
         state = "stunned";
+
+        anim.SetTrigger("ouch");
+
         StartCoroutine(StunnedTime());
     }
     void OnTriggerEnter(Collider player)
@@ -53,8 +58,10 @@ public class EnemyController : MonoBehaviour
     }
     void Update()
     {
+        
         if (state != "stunned")
         {
+
             if (agent.remainingDistance <= agent.stoppingDistance) //done with path
             {
                 Vector3 point;

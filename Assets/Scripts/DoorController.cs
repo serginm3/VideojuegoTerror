@@ -4,20 +4,32 @@ using UnityEngine;
 
 public class DoorController : Interactor
 {
+    private Animation anim;
+    public bool isClosed = true;
     public override void Looking()
     {
-        Debug.Log("LookingDoor");
+        
         GameObject InteractText = GameObject.Find("InteractText");
         InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
     }
 
     public override void Use()
     {
-        this.gameObject.SetActive(false);
-        Debug.Log("a");
-        Debug.Log("NotLookingDoor");
-        GameObject InteractText = GameObject.Find("InteractText");
-        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
+        if (isClosed)
+        {
+            anim.Play("DoorAnimation");
+            Debug.Log("a");
+            Debug.Log("NotLookingDoor");
+            GameObject InteractText = GameObject.Find("InteractText");
+            InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
+            isClosed = false;
+
+        } else
+        {
+            anim.Play("DoorClose");
+            isClosed = true;
+        }
+        
     }
 
     public override void StoppedLooking()
@@ -30,7 +42,8 @@ public class DoorController : Interactor
     // Start is called before the first frame update
     void Start()
     {
-        
+        anim = gameObject.GetComponent<Animation>();
+        anim["DoorAnimation"].layer = 123;
     }
 
     // Update is called once per frame
