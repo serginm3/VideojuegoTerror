@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -8,33 +9,72 @@ public class AscensorController : Interactor
 {
 
     public GameObject positionObject;
+    public int NumPiso;
+    public bool haveKey = false;
+    public GameObject[] butonsList;
     public override void Looking()
     {
         //Debug.Log("Trapdoor");
-        if (InteractText == null)
+        
+        
+        
+        if (haveKey)
         {
-            Vector3 pos = new Vector3(0f, 1f, 0f);
-            InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
-            InteractText.text = "Presiona E para usar el ascensor";
-            Debug.Log("Trapdoor");
+            if (InteractText == null)
+            {
+                Vector3 pos = new Vector3(0f, 1f, 0f);
+                InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
+                InteractText.text = "Presiona E para usar el ascensor";
+                Debug.Log("Trapdoor");
 
-            
+
+            }
+        } else
+        {
+            if (InteractText == null)
+            {
+                Vector3 pos = new Vector3(0f, 1f, 0f);
+                InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
+                InteractText.text = "Colocar boton del ascensor";
+                Debug.Log("Trapdoor");
+
+
+            }
         }
-
         
 
     }
 
     public override void Use()
     {
-        Debug.Log("Used Ascensor");
+        if (haveKey)
+        {
+            Debug.Log("Used Ascensor");
 
-        GameObject player = GameObject.Find("FPSPlayer");
+            GameObject player = GameObject.Find("FPSPlayer");
 
-        player.GetComponent<CharacterController>().enabled = false;
-        player.transform.position = positionObject.transform.position;
-        player.GetComponent<CharacterController>().enabled = true;
+            player.GetComponent<CharacterController>().enabled = false;
+            player.transform.position = positionObject.transform.position;
+            player.GetComponent<CharacterController>().enabled = true;
+        } else {
+            GameObject Inventory = GameObject.Find("Inventory");
+            List<GameObject> inv = Inventory.GetComponent<InventoryList>().InvList;
 
+            foreach (var Item in inv)
+            {
+                if (Item.name == "Piso" + NumPiso)
+                {
+                    haveKey = true;
+                    butonsList = GameObject.FindGameObjectsWithTag("Piso"+NumPiso);
+                    foreach (var buton in butonsList)
+                    {
+                        buton.transform.GetChild(0).gameObject.SetActive(true);
+                    }
+
+                }
+            }
+
+        }
     }
 
     public override void StoppedLooking()
