@@ -1,11 +1,14 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.XR;
 
 public class DoorController : Interactor
 {
     private Animation anim;
+    private Animation animParent;
     public bool isClosed = true;
+    public bool isTrapdoor = false;
     public override void Looking()
     {
         
@@ -15,20 +18,36 @@ public class DoorController : Interactor
 
     public override void Use()
     {
-        if (isClosed)
+        if (isTrapdoor)
         {
-            anim.Play("DoorAnimation");
-            Debug.Log("a");
-            Debug.Log("NotLookingDoor");
-            GameObject InteractText = GameObject.Find("InteractText");
-            InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
-            isClosed = false;
+            if (isClosed)
+            {
+                GameObject trapdoor = GameObject.Find("Trapdoor");
 
+                animParent = trapdoor.GetComponent<Animation>();
+                animParent["TrapdoorOpen"].layer = 123;
+                animParent.Play("TrapdoorOpen");
+                isClosed = false;
+            }
         } else
         {
-            anim.Play("DoorClose");
-            isClosed = true;
+            if (isClosed)
+            {
+                anim.Play("DoorAnimation");
+                Debug.Log("a");
+                Debug.Log("NotLookingDoor");
+                GameObject InteractText = GameObject.Find("InteractText");
+                InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
+                isClosed = false;
+
+            }
+            else
+            {
+                anim.Play("DoorClose");
+                isClosed = true;
+            }
         }
+        
         
     }
 
