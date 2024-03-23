@@ -2,11 +2,14 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.SceneManagement;
 
 public class BigMonsterDMGController : MonoBehaviour
 {
-    int HP = 5;
+    public int HP = 5;
+    public int fase = 3;
     private Animator anim;
+    public bool isKillable = false;
 
     // Update is called once per frame
     private void Start()
@@ -25,6 +28,17 @@ public class BigMonsterDMGController : MonoBehaviour
         {
             GetComponent<EnemyController>().Stun();
             HP = 5;
+            if (isKillable)
+            {
+                fase = fase - 1;
+                if (fase < 1)
+                {
+                    gameObject.SetActive(false);
+                    Time.timeScale = 1f;
+                    SceneManager.LoadScene("Menu");
+                    Cursor.lockState = CursorLockMode.None;
+                }
+            }
         }
     }
 }

@@ -69,6 +69,7 @@ public class AscensorController : Interactor
                     foreach (var buton in butonsList)
                     {
                         buton.transform.GetChild(0).gameObject.SetActive(true);
+                        
                     }
 
                 }
