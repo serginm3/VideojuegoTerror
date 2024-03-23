@@ -1,6 +1,5 @@
 using UnityEngine;
 
-
 public class gunController : MonoBehaviour
 {
     public int damage;
@@ -17,6 +16,7 @@ public class gunController : MonoBehaviour
     public ParticleSystem flash;
 
     public GameObject bulletHoleGraphic, enemyImpact; //muzzleFlash
+    public AudioSource shootSound; // Audio source for shooting sound
 
     private void Start()
     {
@@ -30,7 +30,7 @@ public class gunController : MonoBehaviour
     }
 
 
-    private void MyInput ()
+    private void MyInput()
     {
 
         shooting = Input.GetKeyDown(KeyCode.Mouse0);
@@ -40,7 +40,7 @@ public class gunController : MonoBehaviour
         if (readyToShoot && shooting && !reloading && bulletsLeft > 0)
         {
             Shoot();
-        } 
+        }
 
     }
     public LayerMask shootAt;
@@ -53,8 +53,9 @@ public class gunController : MonoBehaviour
 
         Vector3 direction = fpsCam.transform.forward + new Vector3(x, y, 0);
 
-        if (Physics.Raycast(fpsCam.transform.position, direction, out rayHit, range, shootAt)) {
-        
+        if (Physics.Raycast(fpsCam.transform.position, direction, out rayHit, range, shootAt))
+        {
+
             Debug.Log(rayHit.collider.name);
 
             GameObject impact = null; //Instantiate(bulletHoleGraphic);
@@ -67,16 +68,17 @@ public class gunController : MonoBehaviour
                 Debug.Log(rayHit.collider.gameObject.transform.parent.gameObject.name);
                 rayHit.collider.gameObject.transform.parent.gameObject.GetComponent<BigMonsterDMGController>().TakeDamage(damage);
 
-            } else //not enemy
+            }
+            else //not enemy
             {
-                
+
                 impact = Instantiate(bulletHoleGraphic);
             }
-            
+
 
             impact.transform.position = rayHit.point;
 
-            impact.transform.forward = rayHit.normal; 
+            impact.transform.forward = rayHit.normal;
 
             /*
              NO BORRAR
@@ -91,7 +93,12 @@ public class gunController : MonoBehaviour
 
         }
 
-        
+        // Play shoot sound
+        if (shootSound != null)
+        {
+            shootSound.Play();
+        }
+
         //transform.forward
         flash.Play();
         //Instantiate(muzzleFlash, attackPoint.position, Quaternion.identity);
@@ -104,23 +111,18 @@ public class gunController : MonoBehaviour
 
     }
 
-    private void ResetShot () 
+    private void ResetShot()
     {
         readyToShoot = true;
-    
-    
-    
     }
 
-    private void Reload () 
-    { 
+    private void Reload()
+    {
         reloading = true;
 
         Debug.Log("Beginning reload");
 
         Invoke("ReloadFinished", reloadTime);
-    
-    
     }
 
     private void ReloadFinished()
@@ -130,11 +132,4 @@ public class gunController : MonoBehaviour
         Debug.Log("Reload Finish");
         reloading = false;
     }
-
-
-
-
-
-
-
 }
