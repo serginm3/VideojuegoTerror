@@ -25,9 +25,13 @@ public class DoorController : Interactor
                 GameObject trapdoor = GameObject.Find("Trapdoor");
 
                 animParent = trapdoor.GetComponent<Animation>();
-                animParent["TrapdoorOpen"].layer = 123;
-                animParent.Play("TrapdoorOpen");
+                animParent["TrapDoorOpen"].layer = 123;
+                animParent.Play("TrapDoorOpen");
                 isClosed = false;
+            } else
+            {
+                animParent.Play("TrapDoorClose");
+                isClosed = true;
             }
         } else
         {
