@@ -20,6 +20,12 @@ public class HPController : MonoBehaviour
     public void UpdateHealth(int number)
     {
         Hp = Hp + number;
+
+        if (Hp == 6)
+        {
+            Hp = 5;
+        }
+
         HpUI.text = "HP: " + Hp;
         switch (Hp)
         {
