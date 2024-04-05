@@ -59,6 +59,7 @@ public class SC_FPSController : MonoBehaviour
             }
             else
             {
+         
                 if (WasLookingInteractable) {
                     PrevInteractable.StoppedLooking();
                     WasLookingInteractable = false;
@@ -66,11 +67,22 @@ public class SC_FPSController : MonoBehaviour
                 Debug.DrawRay(playerCamera.transform.position, playerCamera.transform.forward * 1000, Color.white);
                 //Debug.Log("Did not Hit");
             };
-            
 
-            
+
+
         }
-        
+        else
+        {
+
+            if (WasLookingInteractable)
+            {
+                PrevInteractable.StoppedLooking();
+                WasLookingInteractable = false;
+            }
+            Debug.DrawRay(playerCamera.transform.position, playerCamera.transform.forward * 1000, Color.white);
+            //Debug.Log("Did not Hit");
+        };
+
 
     }
 

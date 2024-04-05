@@ -16,12 +16,16 @@ public class gunController : MonoBehaviour
     public ParticleSystem flash;
 
     public GameObject bulletHoleGraphic, enemyImpact; //muzzleFlash
-    public AudioSource shootSound; // Audio source for shooting sound
+    public GameObject soundGameObject;
+    public AudioSource[] shootSound; // Audio source for shooting sound
+    private int audioIndex = 0;
+    public AudioSource reloadSound;
 
     private void Start()
     {
         bulletsLeft = magazineSize;
         readyToShoot = true;
+        shootSound = soundGameObject.GetComponents<AudioSource>();
     }
 
     private void Update()
@@ -59,7 +63,6 @@ public class gunController : MonoBehaviour
             Debug.Log(rayHit.collider.name);
 
             GameObject impact = null; //Instantiate(bulletHoleGraphic);
-            Debug.Log(rayHit.collider.gameObject.layer);
             if (rayHit.collider.gameObject.layer == 8) //enemy
             {
 
@@ -96,7 +99,16 @@ public class gunController : MonoBehaviour
         // Play shoot sound
         if (shootSound != null)
         {
-            shootSound.Play();
+            Debug.Log(audioIndex);
+            //shootSound[audioIndex].pitch = Random.Range(0.5f, 1.5f);
+            shootSound[audioIndex].Play();
+            audioIndex++;
+
+            if (audioIndex >= shootSound.Length)
+            {
+                audioIndex = 0;
+
+            }
         }
 
         //transform.forward
@@ -119,6 +131,8 @@ public class gunController : MonoBehaviour
     private void Reload()
     {
         reloading = true;
+
+        reloadSound.Play();
 
         Debug.Log("Beginning reload");
 
