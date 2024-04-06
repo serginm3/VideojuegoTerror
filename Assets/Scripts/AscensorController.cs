@@ -50,26 +50,6 @@ public class AscensorController : Interactor
 
     public override void Use()
     {
-        if (true) { 
-            if (isClosed)
-            {
-                GameObject trapdoor = GameObject.Find("Trapdoor");
-
-                animParent = trapdoor.GetComponent<Animation>();
-                animParent["ElevatorDoorROpen"].layer = 123;
-                animParent["ElevatorDoorLOpen"].layer = 123;
-                animParent.Play("ElevatorDoorROpen");
-                animParent.Play("ElevatorDoorLOpen");
-                isClosed = false;
-            }
-            else
-            {
-                animParent.Play("ElevatorDoorLClose");
-                animParent.Play("ElevatorDoorRClose");
-                isClosed = true;
-            }
-        }
-
         if (haveKey)
         {
             Debug.Log("Used Ascensor");
@@ -106,7 +86,6 @@ public class AscensorController : Interactor
     public override void StoppedLooking()
     {
         Destroy(InteractText.gameObject, 0.3f);
-
     }
 
     // Start is called before the first frame update
