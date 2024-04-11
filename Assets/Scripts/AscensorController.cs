@@ -73,7 +73,7 @@ public class AscensorController : Interactor
                     butonsList = GameObject.FindGameObjectsWithTag("Piso" + NumPiso);
                     foreach (var buton in butonsList)
                     {
-                        buton.transform.GetChild(0).gameObject.SetActive(true);
+                        buton.transform.GetChild(1).gameObject.SetActive(true);
 
                     }
 
