@@ -2,98 +2,41 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
-public class CallElevatorLogic : Interactor
+public class CallElevatorLogic : MonoBehaviour
 {
-
-    public bool openButton;
-    public bool isClosed = true;
-    private Animation anim;
-    private TextMeshProUGUI UIText;
-
-    public override void Looking()
+    Animator animator;
+    bool isOpen;
+    public float TimeToAutoClose = 3f;
+    private float currentOpenTime = 0;
+    private void Start()
     {
+        
+        animator = GetComponent<Animator>();    
+    }
 
-        if (openButton)
+    private void Update()
+    {
+        if (isOpen)
         {
-            if (isClosed)
-            {
-                UIText.enabled = true;
-                UIText.text = "Pulsar para abrir";
-
-            } else
-            {
-                UIText.enabled = false;
-            }
+            currentOpenTime -= Time.deltaTime;
         }
-        else
-        {
-            if (isClosed)
-            {
-                UIText.enabled = true;
-                UIText.text = "Pulsar para cerrar";
 
-            }
-            else
-            {
-                UIText.enabled = false;
-            }
+        if (currentOpenTime <= 0)
+        {
+            SetOpenDoor(false);
         }
     }
 
-    public override void Use()
+    public void SetOpenDoor(bool isOpen)
     {
-        if (openButton)
+        this.isOpen = isOpen;
+        animator.SetBool("openDoors", isOpen);
+        if (isOpen)
         {
-            if (isClosed)
-            {
-                anim.Play("ElevatorOpenDoors");
-                isClosed = false;
-                StartCoroutine(closeDoors());
-            }
-        } else
-        {
-            if (!isClosed)
-            {
-                StartCoroutine(closeDoors());
-            }
+            currentOpenTime = TimeToAutoClose;
         }
     }
-    private IEnumerator closeDoors()
-    {
-        yield return new WaitForSeconds(5.0f);
 
-        // Set the invulnerable flag to false
-        anim.Play("ElevatorCloseDoors");
-
-        yield return new WaitForSeconds(3.0f);
-        isClosed = true;
-    }
-
-    public override void StoppedLooking()
-    {
-        Debug.Log("NotLookingDoor");
-        GameObject InteractText = GameObject.Find("InteractText");
-        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
-    }
-
-    // Start is called before the first frame update   
-    void Start()
-    {
-        GameObject parent = transform.parent.gameObject;
-        Debug.Log(parent);
-        anim = parent.GetComponent<Animation>();
-        anim["ElevatorOpenDoors"].layer = 123;
-
-        UIText = GameObject.Find("InteractText").GetComponent<TMPro.TextMeshProUGUI>();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (InteractText != null)
-        {
-            InteractText.transform.rotation = Camera.main.transform.rotation;
-        }
-    }
 }

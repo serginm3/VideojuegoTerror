@@ -5153,10 +5153,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 74567245}
-  - component: {fileID: 74567249}
-  - component: {fileID: 74567248}
   - component: {fileID: 74567247}
-  - component: {fileID: 74567246}
+  - component: {fileID: 74567248}
   m_Layer: 7
   m_Name: boton cerrar
   m_TagString: Untagged
@@ -5180,22 +5178,6 @@ Transform:
   - {fileID: 1132679803}
   m_Father: {fileID: 1044027448}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &74567246
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74567244}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f111e84ecdd77904f8249b38ecd1b5b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
-  InteractText: {fileID: 0}
-  openButton: 0
-  isClosed: 1
 --- !u!65 &74567247
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5217,56 +5199,35 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &74567248
-MeshRenderer:
+--- !u!114 &74567248
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 74567244}
   m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 8b609e39e07aa07449b4175866018b1a, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &74567249
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74567244}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd86e1a1c5a75114f97e7543b2d1a116, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  InteractPrefab: {fileID: 0}
+  InteractText: {fileID: 0}
+  OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 754245738}
+        m_TargetAssemblyTypeName: CallElevatorLogic, Assembly-CSharp
+        m_MethodName: SetOpenDoor
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1001 &75400223
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -45157,11 +45118,6 @@ Light:
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
   m_ShadowAngle: 0
---- !u!1 &676974916 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 67012d0c6f94f6145adb761315a2337c, type: 3}
-  m_PrefabInstance: {fileID: 1838465528}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &677529862
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -48921,6 +48877,45 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5725000371507048362, guid: b2452a5c2cd649a4db9eebcd16f7b155, type: 3}
   m_PrefabInstance: {fileID: 753642394}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &754245735 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 383c6a8268e077e4f887c29be3f374c2, type: 3}
+  m_PrefabInstance: {fileID: 2026424768}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &754245737
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 754245735}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a68e66cbb9574ad4d916feab386fbb52, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &754245738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 754245735}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f111e84ecdd77904f8249b38ecd1b5b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  TimeToAutoClose: 3
 --- !u!1001 &756091500
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -66699,7 +66694,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1044027448}
-  - component: {fileID: 1044027449}
   m_Layer: 0
   m_Name: puertas ascensor
   m_TagString: Untagged
@@ -66727,23 +66721,6 @@ Transform:
   - {fileID: 1164432844}
   m_Father: {fileID: 2026424769}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!111 &1044027449
-Animation:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1044027447}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Animation: {fileID: 7400000, guid: 6f283f6b521fc0e4dbd35eed62b01664, type: 2}
-  m_Animations:
-  - {fileID: 7400000, guid: 6f283f6b521fc0e4dbd35eed62b01664, type: 2}
-  - {fileID: 7400000, guid: 08b677c5a86d43942a48310616240fa2, type: 2}
-  m_WrapMode: 0
-  m_PlayAutomatically: 0
-  m_AnimatePhysics: 0
-  m_CullingType: 0
 --- !u!1 &1045493007
 GameObject:
   m_ObjectHideFlags: 0
@@ -69655,7 +69632,7 @@ Transform:
   m_GameObject: {fileID: 1095783159}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 2.795, y: -0.83281064, z: 1.677}
+  m_LocalPosition: {x: 2.795, y: -0.8328106, z: 1.677}
   m_LocalScale: {x: 1.958717, y: 1.9341528, z: 1.9341533}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -75077,7 +75054,7 @@ Transform:
   m_GameObject: {fileID: 1164432843}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 2.795, y: -0.83281064, z: -1.231}
+  m_LocalPosition: {x: 2.795, y: -0.8328106, z: -1.231}
   m_LocalScale: {x: 1.958717, y: 1.9341528, z: 1.9341533}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -89574,10 +89551,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1409564696}
-  - component: {fileID: 1409564699}
-  - component: {fileID: 1409564698}
   - component: {fileID: 1409564697}
-  - component: {fileID: 1409564700}
+  - component: {fileID: 1409564698}
   m_Layer: 7
   m_Name: Cube
   m_TagString: Untagged
@@ -89622,57 +89597,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1409564698
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1409564695}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 8b609e39e07aa07449b4175866018b1a, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1409564699
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1409564695}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!114 &1409564700
+--- !u!114 &1409564698
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -89681,13 +89606,26 @@ MonoBehaviour:
   m_GameObject: {fileID: 1409564695}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f111e84ecdd77904f8249b38ecd1b5b4, type: 3}
+  m_Script: {fileID: 11500000, guid: dd86e1a1c5a75114f97e7543b2d1a116, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   InteractPrefab: {fileID: 0}
   InteractText: {fileID: 0}
-  openButton: 1
-  isClosed: 1
+  OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 754245738}
+        m_TargetAssemblyTypeName: CallElevatorLogic, Assembly-CSharp
+        m_MethodName: SetOpenDoor
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!4 &1410564565 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 252629911600637343, guid: 974c90fb5c85e1145b28c692035ab2f2, type: 3}
@@ -106026,10 +105964,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1690193540}
-  - component: {fileID: 1690193544}
-  - component: {fileID: 1690193543}
   - component: {fileID: 1690193542}
-  - component: {fileID: 1690193541}
+  - component: {fileID: 1690193543}
   m_Layer: 7
   m_Name: boton abrir
   m_TagString: Untagged
@@ -106053,22 +105989,6 @@ Transform:
   - {fileID: 1003013534}
   m_Father: {fileID: 1044027448}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1690193541
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1690193539}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f111e84ecdd77904f8249b38ecd1b5b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
-  InteractText: {fileID: 0}
-  openButton: 1
-  isClosed: 1
 --- !u!65 &1690193542
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -106090,56 +106010,35 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1690193543
-MeshRenderer:
+--- !u!114 &1690193543
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1690193539}
   m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 8b609e39e07aa07449b4175866018b1a, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1690193544
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1690193539}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd86e1a1c5a75114f97e7543b2d1a116, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  InteractPrefab: {fileID: 0}
+  InteractText: {fileID: 0}
+  OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 754245738}
+        m_TargetAssemblyTypeName: CallElevatorLogic, Assembly-CSharp
+        m_MethodName: SetOpenDoor
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!1 &1692453240 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1937078484727500842, guid: e4fcd6f4548a8b14c8a604b9bc680ad9, type: 3}
@@ -115364,10 +115263,7 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 9164773403183501574, guid: 67012d0c6f94f6145adb761315a2337c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 583762975}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 67012d0c6f94f6145adb761315a2337c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1838465533}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 67012d0c6f94f6145adb761315a2337c, type: 3}
 --- !u!4 &1838465529 stripped
 Transform:
@@ -115379,22 +115275,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9164773403183501574, guid: 67012d0c6f94f6145adb761315a2337c, type: 3}
   m_PrefabInstance: {fileID: 1838465528}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1838465533
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 676974916}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f111e84ecdd77904f8249b38ecd1b5b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
-  InteractText: {fileID: 0}
-  openButton: 0
-  isClosed: 1
 --- !u!1001 &1840785834
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -127895,6 +127775,12 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 917369833}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 383c6a8268e077e4f887c29be3f374c2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 754245738}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 383c6a8268e077e4f887c29be3f374c2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 754245737}
     - targetCorrespondingSourceObject: {fileID: -5535398154508123217, guid: 383c6a8268e077e4f887c29be3f374c2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1974958020}
