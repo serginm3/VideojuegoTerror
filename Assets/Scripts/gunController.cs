@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class gunController : MonoBehaviour
@@ -116,6 +117,7 @@ public class gunController : MonoBehaviour
         //Instantiate(muzzleFlash, attackPoint.position, Quaternion.identity);
 
         bulletsLeft--;
+        GameObject.Find("AMMO").GetComponent<ammoController>().UpdateAmmo(-1);
 
         Debug.Log("Fire!");
 
@@ -142,6 +144,8 @@ public class gunController : MonoBehaviour
     private void ReloadFinished()
     {
         bulletsLeft = magazineSize;
+
+        GameObject.Find("AMMO").GetComponent<ammoController>().UpdateAmmo(6);
 
         Debug.Log("Reload Finish");
         reloading = false;
