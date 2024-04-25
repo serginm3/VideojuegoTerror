@@ -24922,7 +24922,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: c65b30109ae7a5d4693309665bd19da7, type: 2}
     - target: {fileID: -1014268425052216762, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_TagString
-      value: Piso3
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 410795244948432404, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_Name
@@ -24954,7 +24954,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2300593632408891413, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_TagString
-      value: Piso2
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 2935109984658927914, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -29002,7 +29002,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: c65b30109ae7a5d4693309665bd19da7, type: 2}
     - target: {fileID: -1014268425052216762, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_TagString
-      value: Piso3
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 410795244948432404, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_Name
@@ -29034,7 +29034,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2300593632408891413, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_TagString
-      value: Piso2
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 2935109984658927914, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -31288,6 +31288,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5149015503972216563, guid: 20d9c287fff82dd49bc0a9b23650f1e1, type: 3}
   m_PrefabInstance: {fileID: 467791370}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &468468165
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 468468166}
+  m_Layer: 0
+  m_Name: Piso2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &468468166
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 468468165}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 30.530008, y: -14.096999, z: -2.3800008}
+  m_LocalScale: {x: 1.4510652, y: 1.4510657, z: 1.4510657}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1798201875}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &468907229
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -61458,7 +61489,7 @@ MonoBehaviour:
   InteractPrefab: {fileID: 0}
   InteractText: {fileID: 0}
   positionObject: {fileID: 1442633015}
-  NumPiso: 2
+  NumPiso: 3
   haveKey: 0
   isClosed: 1
   butonsList: []
@@ -88382,7 +88413,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2300593632408891413, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_TagString
-      value: Piso2
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 2935109984658927914, guid: eab0d66386e8c8549bb6b6e1e70cb290, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -107021,10 +107052,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e259604b9f6944468b5b893ca889635, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
+  InteractPrefab: {fileID: 6038219157995701449, guid: 7a3651451220bb94fb07941866d20036, type: 3}
   InteractText: {fileID: 0}
   positionObject: {fileID: 37934343}
-  NumPiso: 1
+  NumPiso: 2
   haveKey: 0
   isClosed: 1
   butonsList: []
@@ -112427,6 +112458,7 @@ Transform:
   - {fileID: 450296653}
   - {fileID: 111722076}
   - {fileID: 2032304601}
+  - {fileID: 468468166}
   - {fileID: 60354606}
   - {fileID: 659119212}
   - {fileID: 1672082628}
@@ -133897,11 +133929,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e259604b9f6944468b5b893ca889635, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
+  InteractPrefab: {fileID: 6038219157995701449, guid: 7a3651451220bb94fb07941866d20036, type: 3}
   InteractText: {fileID: 0}
   positionObject: {fileID: 864350185}
-  NumPiso: 0
-  haveKey: 0
+  NumPiso: 1
+  haveKey: 1
   isClosed: 1
   butonsList: []
 --- !u!65 &2126699393
