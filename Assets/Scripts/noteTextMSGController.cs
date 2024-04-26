@@ -12,10 +12,11 @@ public class noteTextMSGController : Interactor
     {
         //Debug.Log("Trapdoor");
 
-
         GameObject NoteText = GameObject.Find("NoteText");
+
         NoteText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
         NoteText.GetComponent<TMPro.TextMeshProUGUI>().text = msg;
+
 
     }
 
@@ -26,14 +27,16 @@ public class noteTextMSGController : Interactor
 
     public override void StoppedLooking()
     {
+  
         GameObject NoteText = GameObject.Find("NoteText");
         NoteText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
+
     }
 
     // Start is called before the first frame update
     void Start()
     {
-
+        
     }
 
     // Update is called once per frame
