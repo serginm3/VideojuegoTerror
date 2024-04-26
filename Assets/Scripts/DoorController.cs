@@ -9,6 +9,8 @@ public class DoorController : Interactor
     private Animation animParent;
     public bool isClosed = true;
     public bool isTrapdoor = false;
+    public AudioSource doorOpen;
+    public AudioSource doorClose;
     public override void Looking()
     {
         
@@ -27,10 +29,12 @@ public class DoorController : Interactor
                 animParent = trapdoor.GetComponent<Animation>();
                 animParent["TrapDoorOpen"].layer = 123;
                 animParent.Play("TrapDoorOpen");
+                doorOpen.Play();
                 isClosed = false;
             } else
             {
                 animParent.Play("TrapDoorClose");
+                doorClose.Play();
                 isClosed = true;
             }
         } else
@@ -38,6 +42,7 @@ public class DoorController : Interactor
             if (isClosed)
             {
                 anim.Play("DoorAnimation");
+                doorOpen.Play();
                 Debug.Log("a");
                 Debug.Log("NotLookingDoor");
                 GameObject InteractText = GameObject.Find("InteractText");
@@ -48,6 +53,7 @@ public class DoorController : Interactor
             else
             {
                 anim.Play("DoorClose");
+                doorClose.Play();
                 isClosed = true;
             }
         }

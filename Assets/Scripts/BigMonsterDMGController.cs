@@ -10,6 +10,8 @@ public class BigMonsterDMGController : MonoBehaviour
     public int fase = 3;
     private Animator anim;
     public bool isKillable = false;
+    public AudioSource growlMonster;
+    public AudioSource breathMonster;
 
     // Update is called once per frame
     private void Start()
@@ -40,5 +42,19 @@ public class BigMonsterDMGController : MonoBehaviour
                 }
             }
         }
+    }
+
+    public void playGrowlSound ()
+    {
+
+        growlMonster.Play();
+
+    }
+
+    public void playBreathSound()
+    {
+
+        breathMonster.Play();
+
     }
 }
