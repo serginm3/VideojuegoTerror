@@ -64683,7 +64683,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e259604b9f6944468b5b893ca889635, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
+  InteractPrefab: {fileID: 6038219157995701449, guid: 7a3651451220bb94fb07941866d20036, type: 3}
   InteractText: {fileID: 0}
   positionObject: {fileID: 1442633015}
   NumPiso: 3
@@ -83659,7 +83659,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e259604b9f6944468b5b893ca889635, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
+  InteractPrefab: {fileID: 6038219157995701449, guid: 7a3651451220bb94fb07941866d20036, type: 3}
   InteractText: {fileID: 0}
   positionObject: {fileID: 1442633015}
   NumPiso: 3
@@ -104720,7 +104720,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e259604b9f6944468b5b893ca889635, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  InteractPrefab: {fileID: 0}
+  InteractPrefab: {fileID: 6038219157995701449, guid: 7a3651451220bb94fb07941866d20036, type: 3}
   InteractText: {fileID: 0}
   positionObject: {fileID: 1442633015}
   NumPiso: 3
