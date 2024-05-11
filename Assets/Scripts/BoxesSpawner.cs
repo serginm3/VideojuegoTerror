@@ -3,12 +3,20 @@ using System.Collections;
 
 public class BoxesSpawner : MonoBehaviour
 {
+    public static BoxesSpawner instance;
+
     public GameObject objectToSpawn;
     public Transform spawnPoint;
     public float spawnInterval = 5f;
     private bool playerTouched = false;
     private GameObject spawnedObject;
 
+    public Animator anim;
+
+    private void Awake()
+    {
+        instance = this;
+    }
     void Start()
     {
         StartCoroutine(SpawnObjectRoutine());
@@ -24,13 +32,10 @@ public class BoxesSpawner : MonoBehaviour
             {
                 if (spawnedObject != null)
                 {
-                    Debug.Log("Holaaa");
                     Destroy(spawnedObject);
                 }
-                Debug.Log("Adeu");
 
                 spawnedObject = Instantiate(objectToSpawn, spawnPoint.position, Quaternion.identity);
-                spawnedObject.transform.localScale = new Vector3(4f, 4f, 4f);
             }
             else
             {
@@ -41,9 +46,18 @@ public class BoxesSpawner : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Picker"))
         {
             playerTouched = true;
+        }
+    }
+
+    public void SetTouched(bool touched)
+    {
+        playerTouched = touched;
+        if (!touched && spawnedObject != null)
+        {
+            spawnPoint.position = spawnedObject.transform.position;
         }
     }
 }

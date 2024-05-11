@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Piso2
   - Piso3
+  - Picker
   layers:
   - Default
   - TransparentFX
