@@ -138127,7 +138127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e32b6119375ffe248ae616fb9ab60e84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  objectToSpawn: {fileID: 574126791799219430, guid: a3a577830b7b7124b8c047fa72fd31bc, type: 3}
+  objectToSpawn: {fileID: 254102249264496951, guid: b476042f437907644874f2e28922278b, type: 3}
   spawnPoint: {fileID: 1962132050}
   spawnInterval: 28
   anim: {fileID: 0}

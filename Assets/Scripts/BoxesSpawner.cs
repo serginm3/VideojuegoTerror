@@ -54,6 +54,10 @@ public class BoxesSpawner : MonoBehaviour
 
     public void SetTouched(bool touched)
     {
-        playerTouched = true;
+        playerTouched = touched;
+        if (!touched && spawnedObject != null)
+        {
+            spawnPoint.position = spawnedObject.transform.position;
+        }
     }
 }

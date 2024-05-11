@@ -11,5 +11,6 @@ public class BoxController : MonoBehaviour
     {
         BoxesSpawner.instance.SetTouched(true);
         anim.SetBool("isTouched", true);
+        anim.enabled = false;
     }
 }
