@@ -1,0 +1,68 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class ImanSpawner : Interactor
+{
+    public GameObject door;
+    public GameObject doorLight;
+    private bool imanActive = false;
+    public GameObject iman;
+    public bool done = false;
+
+    private void Start()
+    {
+        iman.SetActive(false);
+    }
+
+    public override void Looking()
+    {
+        lookForIman();
+
+        if (imanActive == true && done == false)
+        {
+            if (InteractText == null)
+            {
+                Vector3 pos = new Vector3(0f, 0.5f, 0f);
+                InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
+                InteractText.text = "Presiona E para imantar";
+                InteractText.fontSize = 2;
+            }
+        }
+    }
+
+    public override void Use()
+    {
+        if (door != null)
+        {
+            door.SetActive(false);
+        }
+
+        ImanOn();
+        done = true;
+
+        if (doorLight != null)
+        {
+            doorLight.SetActive(true);
+
+        }
+
+
+    }
+    public override void StoppedLooking()
+    {
+        Destroy(InteractText.gameObject, 0.3f);
+    }
+
+    void ImanOn()
+    {
+        iman.SetActive(true);
+    }
+
+    public void lookForIman()
+    {
+        imanActive = BoxController.instance.GetIman();
+    }
+
+}
+

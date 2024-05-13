@@ -1,0 +1,55 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class ImanPickUp : Interactor
+{
+
+    public GameObject door; // Reference to the door object
+    public GameObject doorLight;
+
+
+    public override void Looking()
+    {
+        Debug.Log("hola A");
+        if (InteractText == null)
+        {
+            Vector3 pos = new Vector3(0f, 0.5f, 0f);
+            InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
+            InteractText.text = "Presiona E para recoger";
+            InteractText.fontSize = 2;
+            Debug.Log("Key");
+        }
+    }
+
+    public override void Use()
+    {
+        Debug.Log("hola B");
+        if (door != null)
+        {
+            door.SetActive(false); // You can replace this with your own door-opening logic
+        }
+
+        Pickup();
+
+        if (doorLight != null)
+        {
+            doorLight.SetActive(true);
+
+        }
+
+
+    }
+    public override void StoppedLooking()
+    {
+        Destroy(InteractText.gameObject, 0.3f);
+    }
+
+    void Pickup()
+    {
+
+        Destroy(gameObject);
+        BoxController.instance.ActivateIman();
+    }
+
+}
