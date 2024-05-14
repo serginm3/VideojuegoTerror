@@ -54,7 +54,7 @@ public class EnemyController_version2 : MonoBehaviour
     private void FieldOfViewCheck()
     {
         objectives = Physics.OverlapSphere(transform.position, radius, 1 << targetLayer);
-        Debug.Log(targetLayer);
+        //Debug.Log(targetLayer);
 
         if (objectives.Length == 0)
         {

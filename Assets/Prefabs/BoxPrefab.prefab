@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2959414694320132175}
   - component: {fileID: 3454632323163865974}
   - component: {fileID: 3716062085625812757}
+  - component: {fileID: 98668411474611866}
   m_Layer: 7
   m_Name: BoxPrefab
   m_TagString: Untagged
@@ -71,6 +72,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   anim: {fileID: 9203633069149890874}
+  rb: {fileID: 98668411474611866}
+  destinationPoints:
+  - {fileID: 4848893342706658352, guid: aef54a61851bf9942ae70753f0388a23, type: 3}
+  - {fileID: 7015680904374698058, guid: 15da21c4c4d3cb241b00ee1017ab4e93, type: 3}
+  - {fileID: 3016279272260168149, guid: a8b148fc22132ac40acfc572647cde5e, type: 3}
+  - {fileID: 9154914390579041151, guid: 67280ca439acd2245ba08759751c9026, type: 3}
+  - {fileID: 8677829095748315287, guid: abbf5746c2dce944bb2c7fdd2746d35a, type: 3}
+  - {fileID: 1047104634438477538, guid: 9e5cf8a2561bf454ea5db0e2a432674a, type: 3}
+  - {fileID: 1853321712415426368, guid: c5b41f94d6959a54987f753ddfd07cad, type: 3}
+  - {fileID: 685400984973919574, guid: 01abf55cc413c094c8801ce30487c23a, type: 3}
+  - {fileID: 8400385896689796215, guid: 59ef10953ddeb3b43aa8ab53b3c44a18, type: 3}
+  moveSpeed: 20
 --- !u!65 &3454632323163865974
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -109,6 +122,34 @@ MonoBehaviour:
   door: {fileID: 0}
   doorLight: {fileID: 0}
   iman: {fileID: 7140459656956221498}
+  done: 0
+--- !u!54 &98668411474611866
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 254102249264496951}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &5038211738581624251
 GameObject:
   m_ObjectHideFlags: 0

@@ -6,11 +6,46 @@ public class BoxController : MonoBehaviour
 {
     public static BoxController instance;
     public Animator anim;
+    public Rigidbody rb;
+
     private bool imanActive = false;
+    private bool buttonPushed = false;
+    private bool deactivateButton = false;
+
+    public List<Transform> destinationPoints;
+    private int currentDestinationIndex = 0;
+    public int moveSpeed = 5;
 
     private void Awake()
     {
         instance = this;
+    }
+
+    private void Update()
+    {
+
+        buttonPushed = ButtonPusher.instance.GetPushed();
+        deactivateButton = ButtonPusher.instance.GetDeactivate();
+
+        if (buttonPushed)
+        {
+
+            if (destinationPoints != null && destinationPoints.Count > 0)
+            {
+                Transform currentDestination = destinationPoints[currentDestinationIndex];
+                transform.position = Vector3.MoveTowards(transform.position, currentDestination.position, Time.deltaTime * moveSpeed);
+
+                if (Vector3.Distance(transform.position, currentDestination.position) < 0.1f)
+                {
+                    currentDestinationIndex = (currentDestinationIndex + 1) % destinationPoints.Count;
+                }
+            }
+        }
+        else if (deactivateButton)
+        {
+            rb.isKinematic = false;
+        }
+
     }
 
     public void OnTriggerEnter(Collider other)
