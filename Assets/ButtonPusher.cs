@@ -11,6 +11,7 @@ public class ButtonPusher : Interactor
     private bool deactivateButton = false;
     private int pushedCounter = 0;
     private bool playerTouched = false;
+    public bool done = true;
 
     private void Awake()
     {
@@ -36,8 +37,9 @@ public class ButtonPusher : Interactor
         }
 
         playerTouched = BoxesSpawner.instance.GetPlayerTouched();
+        done = ImanSpawner.instance.GetDone();
 
-        if (playerTouched)
+        if (playerTouched && done)
         {
             pushedCounter++;
 

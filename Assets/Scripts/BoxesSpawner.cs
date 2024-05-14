@@ -38,11 +38,7 @@ public class BoxesSpawner : MonoBehaviour
                 }
 
                 spawnedObject = Instantiate(objectToSpawn, spawnPoint.position, Quaternion.identity);
-            }
-            else
-            {
-                playerTouched = false;
-                spawnedObject = Instantiate(objectToSpawn, spawnPoint.position, Quaternion.identity);
+                ImanPickUp.instance.ActivatePickUp();
             }
 
 
@@ -51,7 +47,7 @@ public class BoxesSpawner : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Picker"))
+        if (other.CompareTag("Player"))
         {
             playerTouched = true;
         }
@@ -76,6 +72,18 @@ public class BoxesSpawner : MonoBehaviour
         if (box != null)
         {
             Destroy(box, 5f);
+            ImanPickUp.instance.ActivatePickUp();
+            ImanSpawner.instance.DeactivateDone();
+            RespawnBox();
+        }
+    }
+
+    public void RespawnBox()
+    {
+        if (spawnedObject != null)
+        {
+            spawnedObject = Instantiate(objectToSpawn, spawnPoint.position, Quaternion.identity);
+            playerTouched = false;
         }
     }
 }

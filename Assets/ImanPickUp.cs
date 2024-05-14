@@ -4,8 +4,15 @@ using UnityEngine;
 
 public class ImanPickUp : Interactor
 {
+    public static ImanPickUp instance;
     public GameObject door;
     public GameObject doorLight;
+    public bool isTaken = false;
+
+    private void Awake()
+    {
+        instance = this;
+    }
 
     public override void Looking()
     {
@@ -42,7 +49,19 @@ public class ImanPickUp : Interactor
 
     void Pickup()
     {
-        Destroy(gameObject);
+        gameObject.SetActive(false);
         BoxController.instance.ActivateIman();
+        isTaken = true;
+    }
+
+    public void ActivatePickUp()
+    {
+        gameObject.SetActive(true);
+        isTaken = false;
+    }
+    
+    public bool IsTaken()
+    {
+        return isTaken;
     }
 }

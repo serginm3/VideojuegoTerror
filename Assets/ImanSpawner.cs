@@ -9,7 +9,8 @@ public class ImanSpawner : Interactor
     public GameObject doorLight;
     private bool imanActive = false;
     public GameObject iman;
-    public bool done = false;
+    public bool done;
+    public bool isInside = false;
 
     private void Awake()
     {
@@ -19,6 +20,7 @@ public class ImanSpawner : Interactor
     private void Start()
     {
         iman.SetActive(false);
+        done = false;
     }
 
     public override void Looking()
@@ -44,8 +46,14 @@ public class ImanSpawner : Interactor
             door.SetActive(false);
         }
 
-        ImanOn();
-        done = true;
+        isInside = ImanPickUp.instance.IsTaken();
+
+        if (isInside)
+        {
+            ImanOn();
+            done = true;
+            isInside = false;
+        }
 
         if (doorLight != null)
         {
@@ -57,7 +65,10 @@ public class ImanSpawner : Interactor
     }
     public override void StoppedLooking()
     {
-        Destroy(InteractText.gameObject, 0.3f);
+        if (InteractText != null)
+        {
+            Destroy(InteractText.gameObject, 0.3f);
+        }
     }
 
     void ImanOn()
@@ -73,6 +84,11 @@ public class ImanSpawner : Interactor
     public bool GetDone()
     {
         return done;
+    }
+
+    public void DeactivateDone()
+    {
+        done = false;
     }
 
 

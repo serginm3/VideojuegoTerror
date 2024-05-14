@@ -11,8 +11,6 @@ public class BoxController : MonoBehaviour
     private bool imanActive = false;
     private bool buttonPushed = false;
     private bool deactivateButton = false;
-    private bool imanDone = false;
-
     public List<Transform> destinationPoints;
     private int currentDestinationIndex = 0;
     public int moveSpeed = 5;
@@ -27,7 +25,6 @@ public class BoxController : MonoBehaviour
 
         buttonPushed = ButtonPusher.instance.GetPushed();
         deactivateButton = ButtonPusher.instance.GetDeactivate();
-        imanDone = ImanSpawner.instance.GetDone();
        
         if (buttonPushed)
         {
