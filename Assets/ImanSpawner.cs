@@ -4,11 +4,17 @@ using UnityEngine;
 
 public class ImanSpawner : Interactor
 {
+    public static ImanSpawner instance;
     public GameObject door;
     public GameObject doorLight;
     private bool imanActive = false;
     public GameObject iman;
     public bool done = false;
+
+    private void Awake()
+    {
+        instance = this;
+    }
 
     private void Start()
     {
@@ -63,6 +69,12 @@ public class ImanSpawner : Interactor
     {
         imanActive = BoxController.instance.GetIman();
     }
+
+    public bool GetDone()
+    {
+        return done;
+    }
+
 
 }
 

@@ -10,6 +10,7 @@ public class ButtonPusher : Interactor
     private bool buttonPushed = false;
     private bool deactivateButton = false;
     private int pushedCounter = 0;
+    private bool playerTouched = false;
 
     private void Awake()
     {
@@ -34,19 +35,23 @@ public class ButtonPusher : Interactor
             door.SetActive(false);
         }
 
-        pushedCounter++;
+        playerTouched = BoxesSpawner.instance.GetPlayerTouched();
 
-        if (pushedCounter <= 1)
+        if (playerTouched)
         {
-            deactivateButton = false;
-            buttonPushed = true;
-        }
-        else if (pushedCounter >= 2)
-        {
-            Debug.Log("hola");
-            buttonPushed = false;
-            deactivateButton = true;
-            pushedCounter = 0;
+            pushedCounter++;
+
+            if (pushedCounter <= 1)
+            {
+                deactivateButton = false;
+                buttonPushed = true;
+            }
+            else if (pushedCounter >= 2)
+            {
+                buttonPushed = false;
+                deactivateButton = true;
+                pushedCounter = 0;
+            }
         }
 
 
@@ -71,5 +76,10 @@ public class ButtonPusher : Interactor
     public bool GetDeactivate()
     {
         return deactivateButton;
+    }
+
+    public void Deactivate()
+    {
+        deactivateButton = false;
     }
 }

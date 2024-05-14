@@ -4,10 +4,8 @@ using UnityEngine;
 
 public class ImanPickUp : Interactor
 {
-
     public GameObject door;
     public GameObject doorLight;
-
 
     public override void Looking()
     {

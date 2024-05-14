@@ -11,6 +11,7 @@ public class BoxController : MonoBehaviour
     private bool imanActive = false;
     private bool buttonPushed = false;
     private bool deactivateButton = false;
+    private bool imanDone = false;
 
     public List<Transform> destinationPoints;
     private int currentDestinationIndex = 0;
@@ -26,10 +27,11 @@ public class BoxController : MonoBehaviour
 
         buttonPushed = ButtonPusher.instance.GetPushed();
         deactivateButton = ButtonPusher.instance.GetDeactivate();
-
+        imanDone = ImanSpawner.instance.GetDone();
+       
         if (buttonPushed)
         {
-
+            rb.isKinematic = true;
             if (destinationPoints != null && destinationPoints.Count > 0)
             {
                 Transform currentDestination = destinationPoints[currentDestinationIndex];
@@ -44,6 +46,8 @@ public class BoxController : MonoBehaviour
         else if (deactivateButton)
         {
             rb.isKinematic = false;
+            SetFalling();
+            ButtonPusher.instance.Deactivate();
         }
 
     }
@@ -63,5 +67,10 @@ public class BoxController : MonoBehaviour
     public bool GetIman()
     {
         return imanActive;
+    }
+
+    public void SetFalling()
+    {
+        BoxesSpawner.instance.HasFallen(gameObject);
     }
 }

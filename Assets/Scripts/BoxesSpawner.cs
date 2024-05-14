@@ -13,6 +13,7 @@ public class BoxesSpawner : MonoBehaviour
 
     public Animator anim;
 
+
     private void Awake()
     {
         instance = this;
@@ -26,6 +27,7 @@ public class BoxesSpawner : MonoBehaviour
     {
         while (true)
         {
+
             yield return new WaitForSeconds(spawnInterval);
 
             if (!playerTouched)
@@ -40,7 +42,10 @@ public class BoxesSpawner : MonoBehaviour
             else
             {
                 playerTouched = false;
+                spawnedObject = Instantiate(objectToSpawn, spawnPoint.position, Quaternion.identity);
             }
+
+
         }
     }
 
@@ -58,6 +63,19 @@ public class BoxesSpawner : MonoBehaviour
         if (!touched && spawnedObject != null)
         {
             spawnPoint.position = spawnedObject.transform.position;
+        }
+    }
+
+    public bool GetPlayerTouched()
+    {
+        return playerTouched;
+    }
+
+    public void HasFallen(GameObject box)
+    {
+        if (box != null)
+        {
+            Destroy(box, 5f);
         }
     }
 }
