@@ -82,6 +82,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c42d0b0bc7d27584fa22ea8ee8ed021d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3285527197748372234}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c42d0b0bc7d27584fa22ea8ee8ed021d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6594125000082389749}
   m_SourcePrefab: {fileID: 100100000, guid: c42d0b0bc7d27584fa22ea8ee8ed021d, type: 3}
 --- !u!1 &4862818352435589945 stripped
 GameObject:
@@ -102,8 +105,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   InteractPrefab: {fileID: 6038219157995701449, guid: 7a3651451220bb94fb07941866d20036, type: 3}
   InteractText: {fileID: 0}
-  door: {fileID: 0}
-  doorLight: {fileID: 0}
+  isTaken: 0
+  outline: {fileID: 0}
 --- !u!65 &3285527197748372234
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -125,3 +128,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.42480886, y: 0.424809, z: 0.14031902}
   m_Center: {x: 0, y: 0, z: 0.07015951}
+--- !u!114 &6594125000082389749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4862818352435589945}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 7
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []

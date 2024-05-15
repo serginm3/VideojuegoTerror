@@ -5,13 +5,14 @@ using UnityEngine;
 public class ImanPickUp : Interactor
 {
     public static ImanPickUp instance;
-    public GameObject door;
-    public GameObject doorLight;
     public bool isTaken = false;
+    public Outline outline;
 
     private void Awake()
     {
         instance = this;
+        outline = this.gameObject.GetComponent<Outline>();
+        outline.enabled = false;
     }
 
     public override void Looking()
@@ -22,29 +23,19 @@ public class ImanPickUp : Interactor
             InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
             InteractText.text = "Presiona E para recoger";
             InteractText.fontSize = 2;
+            outline.enabled = true;
         }
     }
 
     public override void Use()
     {
-        if (door != null)
-        {
-            door.SetActive(false);
-        }
-
         Pickup();
-
-        if (doorLight != null)
-        {
-            doorLight.SetActive(true);
-
-        }
-
-
     }
+
     public override void StoppedLooking()
     {
         Destroy(InteractText.gameObject, 0.3f);
+        outline.enabled = false;
     }
 
     void Pickup()
