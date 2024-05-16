@@ -6,12 +6,18 @@ using UnityEngine.SceneManagement;
 
 public class BigMonsterDMGController : MonoBehaviour
 {
+    public static BigMonsterDMGController instance;
     public int HP = 5;
     public int fase = 3;
     private Animator anim;
     public bool isKillable = false;
     public AudioSource growlMonster;
     public AudioSource breathMonster;
+
+    private void Awake()
+    {
+        instance = this;
+    }
 
     // Update is called once per frame
     private void Start()
