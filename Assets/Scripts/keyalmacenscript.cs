@@ -4,9 +4,18 @@ using UnityEngine;
 
 public class keyalmacenscript : Interactor
 {
+
     public GameObject door; // Reference to the door object
     public GameObject doorLight;
-
+    public Outline outline;
+    
+    
+    void Start()
+    {
+        
+        outline = this.gameObject.GetComponent<Outline>();
+        outline.enabled = false;
+    }
     void Update()
     {
         
@@ -25,7 +34,7 @@ public class keyalmacenscript : Interactor
 
             
         }
-
+        outline.enabled = true;
     }
 
     public override void Use() {
@@ -49,6 +58,7 @@ public class keyalmacenscript : Interactor
 
     public override void StoppedLooking()
     {
+        outline.enabled = false;
         Destroy(InteractText.gameObject, 0.3f);
     }
 }

@@ -48296,6 +48296,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 308534971}
     m_Modifications:
     - target: {fileID: 2715290908931787833, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2715290908931787833, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: 8b609e39e07aa07449b4175866018b1a, type: 2}
@@ -48373,7 +48377,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6110885497469456185, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
       insertIndex: -1
       addedObject: {fileID: 821329260}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8849113472238376109, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1222944465}
   m_SourcePrefab: {fileID: 100100000, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
 --- !u!1001 &640003376
 PrefabInstance:
@@ -60875,6 +60882,7 @@ MonoBehaviour:
   InteractText: {fileID: 0}
   door: {fileID: 128902079}
   doorLight: {fileID: 0}
+  outline: {fileID: 0}
 --- !u!64 &821329259
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -80483,6 +80491,7 @@ MonoBehaviour:
   InteractText: {fileID: 0}
   door: {fileID: 440938291}
   doorLight: {fileID: 0}
+  outline: {fileID: 0}
 --- !u!65 &1103400564
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -84745,6 +84754,11 @@ Transform:
   - {fileID: 526277076}
   m_Father: {fileID: 1449900858}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1154904055 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8849113472238376109, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
+  m_PrefabInstance: {fileID: 638421403}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1155417815
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -90881,6 +90895,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6110885497469456185, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
   m_PrefabInstance: {fileID: 638421403}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1222944465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1154904055}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 7.22
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
 --- !u!1 &1225221230
 GameObject:
   m_ObjectHideFlags: 0
@@ -91412,15 +91444,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 363.13
+      value: 89.346
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.39
+      value: 5.01
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 242
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalRotation.w
@@ -119330,6 +119362,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8849113472238376109, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1654031156}
+    - targetCorrespondingSourceObject: {fileID: 8849113472238376109, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1654031160}
   m_SourcePrefab: {fileID: 100100000, guid: 93f1d9ae0455dbe45aaae3aa201527bd, type: 3}
 --- !u!4 &1654031154 stripped
 Transform:
@@ -119361,6 +119396,25 @@ MonoBehaviour:
   - {fileID: 1111887026}
   - {fileID: 877787759}
   - {fileID: 1984736310}
+  outline: {fileID: 0}
+--- !u!114 &1654031160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1654031155}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 7.04
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
 --- !u!1001 &1655025350
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -120628,6 +120682,7 @@ MonoBehaviour:
   InteractText: {fileID: 0}
   door: {fileID: 1662403037}
   doorLight: {fileID: 344591526}
+  outline: {fileID: 0}
 --- !u!65 &1672643674
 BoxCollider:
   m_ObjectHideFlags: 0
