@@ -36,7 +36,7 @@ public class BigMonsterDMGController : MonoBehaviour
         Debug.Log("Monster: " + HP);
         if (HP < 1)
         {
-            GetComponent<EnemyController>().Stun();
+            GetComponent<EnemyController_version2>().Stun();
             HP = 5;
             if (isKillable)
             {

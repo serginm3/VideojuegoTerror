@@ -65,7 +65,7 @@ public class gunController : MonoBehaviour
 
             GameObject impact = null;
 
-            if (rayHit.collider.gameObject.layer == LayerMask.NameToLayer("Enemy"))
+            if (rayHit.collider.gameObject.layer == LayerMask.NameToLayer("enemy"))
             {
                 Debug.Log("Enemy hit: " + rayHit.collider.gameObject.name);
                 impact = Instantiate(enemyImpact);
@@ -74,7 +74,7 @@ public class gunController : MonoBehaviour
                 if (parentObject != null)
                 {
                     Debug.Log("Parent object: " + parentObject.name);
-                    var bigMonsterDmgController = parentObject.GetComponent<BigMonsterDMGController>();
+                    var bigMonsterDmgController = parentObject.GetComponentInChildren<BigMonsterDMGController>();
                     if (bigMonsterDmgController != null)
                     {
                         bigMonsterDmgController.TakeDamage(damage);
