@@ -58,10 +58,7 @@ public class BoxController : MonoBehaviour
             anim.enabled = false;
         }
 
-        else if (other.CompareTag("Boss"))
-        {
-            BigMonsterDMGController.instance.TakeDamage(1);
-        }
+        
     }
 
     public void ActivateIman()

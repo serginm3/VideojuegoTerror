@@ -16,9 +16,9 @@ public class gunController : MonoBehaviour
     public LayerMask enemy;
     public ParticleSystem flash;
 
-    public GameObject bulletHoleGraphic, enemyImpact; //muzzleFlash
+    public GameObject bulletHoleGraphic, enemyImpact;
     public GameObject soundGameObject;
-    public AudioSource[] shootSound; // Audio source for shooting sound
+    public AudioSource[] shootSound;
     private int audioIndex = 0;
     public AudioSource reloadSound;
 
@@ -34,20 +34,21 @@ public class gunController : MonoBehaviour
         MyInput();
     }
 
-
     private void MyInput()
     {
-
         shooting = Input.GetKeyDown(KeyCode.Mouse0);
 
-        if (Input.GetKeyDown(KeyCode.R) && bulletsLeft < magazineSize && !reloading) Reload();
+        if (Input.GetKeyDown(KeyCode.R) && bulletsLeft < magazineSize && !reloading)
+        {
+            Reload();
+        }
 
         if (readyToShoot && shooting && !reloading && bulletsLeft > 0)
         {
             Shoot();
         }
-
     }
+
     public LayerMask shootAt;
     private void Shoot()
     {
@@ -60,69 +61,65 @@ public class gunController : MonoBehaviour
 
         if (Physics.Raycast(fpsCam.transform.position, direction, out rayHit, range, shootAt))
         {
-
             Debug.Log(rayHit.collider.name);
 
-            GameObject impact = null; //Instantiate(bulletHoleGraphic);
-            if (rayHit.collider.gameObject.layer == 8) //enemy
-            {
+            GameObject impact = null;
 
-                Debug.Log("Enemy");
+            if (rayHit.collider.gameObject.layer == LayerMask.NameToLayer("Enemy"))
+            {
+                Debug.Log("Enemy hit: " + rayHit.collider.gameObject.name);
                 impact = Instantiate(enemyImpact);
-                Debug.Log(rayHit.collider.gameObject.transform.parent.gameObject.name);
-                rayHit.collider.gameObject.transform.parent.gameObject.GetComponent<BigMonsterDMGController>().TakeDamage(damage);
 
+                var parentObject = rayHit.collider.gameObject.transform.parent;
+                if (parentObject != null)
+                {
+                    Debug.Log("Parent object: " + parentObject.name);
+                    var bigMonsterDmgController = parentObject.GetComponent<BigMonsterDMGController>();
+                    if (bigMonsterDmgController != null)
+                    {
+                        bigMonsterDmgController.TakeDamage(damage);
+                    }
+                    else
+                    {
+                        Debug.LogError("BigMonsterDMGController not found on parent object.");
+                    }
+                }
+                else
+                {
+                    Debug.LogError("Parent object is null.");
+                }
             }
-            else //not enemy
+            else
             {
-
                 impact = Instantiate(bulletHoleGraphic);
             }
 
-
-            impact.transform.position = rayHit.point;
-
-            impact.transform.forward = rayHit.normal;
-
-            /*
-             NO BORRAR
-              if (rayHit.collider.CompareTag("Enemy"))
+            if (impact != null)
             {
-                rayHit.collider.GetComponent<enemy>().TakeDamage(damage);
-
-            } 
-             */
-
-
-
+                impact.transform.position = rayHit.point;
+                impact.transform.forward = rayHit.normal;
+            }
         }
 
-        // Play shoot sound
         if (shootSound != null)
         {
             Debug.Log(audioIndex);
-            //shootSound[audioIndex].pitch = Random.Range(0.5f, 1.5f);
             shootSound[audioIndex].Play();
             audioIndex++;
 
             if (audioIndex >= shootSound.Length)
             {
                 audioIndex = 0;
-
             }
         }
 
-        //transform.forward
         flash.Play();
-        //Instantiate(muzzleFlash, attackPoint.position, Quaternion.identity);
-
         bulletsLeft--;
         GameObject.Find("AMMO").GetComponent<ammoController>().UpdateAmmo(-1);
 
         Debug.Log("Fire!");
 
         Invoke("ResetShot", timeBetweenShooting);
-
     }
 
     private void ResetShot()

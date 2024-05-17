@@ -132,7 +132,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 24.579, y: 3.8132467, z: -9.637}
-  m_LocalScale: {x: 1.4949996, y: 1.495, z: 1.4949996}
+  m_LocalScale: {x: 0.3119345, y: 0.35498422, z: 4.9355927}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4196377141253066}
@@ -154,8 +154,9 @@ GameObject:
   - component: {fileID: 1838919529266507895}
   - component: {fileID: 730477369036247735}
   - component: {fileID: 3037794654751305794}
-  - component: {fileID: 4680157913289037524}
   - component: {fileID: 3657289005290510548}
+  - component: {fileID: 8288567681536529016}
+  - component: {fileID: 4924263263251532306}
   m_Layer: 7
   m_Name: Door
   m_TagString: Untagged
@@ -177,7 +178,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4004346039268598}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -2.5200002, z: 0}
 --- !u!33 &33363240149673590
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -460,7 +461,25 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!111 &4680157913289037524
+--- !u!114 &3657289005290510548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744751282808826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a1e8bf3f20cb274ebd19338efda148c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  InteractPrefab: {fileID: 0}
+  InteractText: {fileID: 0}
+  isClosed: 1
+  isTrapdoor: 0
+  doorOpen: {fileID: 0}
+  doorClose: {fileID: 0}
+--- !u!111 &8288567681536529016
 Animation:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -477,7 +496,7 @@ Animation:
   m_PlayAutomatically: 1
   m_AnimatePhysics: 0
   m_CullingType: 0
---- !u!114 &3657289005290510548
+--- !u!114 &4924263263251532306
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
