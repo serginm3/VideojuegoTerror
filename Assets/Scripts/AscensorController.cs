@@ -15,7 +15,8 @@ public class AscensorController : Interactor
     public GameObject[] butonsList;
     private Animation anim;
     private Animation animParent;
-    
+    public Outline outline;
+
 
     public override void Looking()
     {
@@ -45,7 +46,7 @@ public class AscensorController : Interactor
             }
         }
 
-
+        outline.enabled = true;
     }
 
     public override void Use()
@@ -86,12 +87,13 @@ public class AscensorController : Interactor
     public override void StoppedLooking()
     {
         Destroy(InteractText.gameObject, 0.3f);
+        outline.enabled = false;
     }
 
     // Start is called before the first frame update
     void Start()
     {
-
+        outline = this.gameObject.GetComponent<Outline>();
     }
 
     // Update is called once per frame

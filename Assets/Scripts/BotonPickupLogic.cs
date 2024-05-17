@@ -7,6 +7,12 @@ public class BotonPickupLogic : Interactor
 {
     // Start is called before the first frame update
     public GameObject boton;
+    public Outline outline;
+
+    void Start()
+    {
+        outline = this.gameObject.GetComponent<Outline>();
+    }
     public override void Looking()
     {
         //Debug.Log("Trapdoor");
@@ -19,7 +25,7 @@ public class BotonPickupLogic : Interactor
 
         }
 
-
+        outline.enabled = true;
 
     }
 
@@ -34,12 +40,9 @@ public class BotonPickupLogic : Interactor
     public override void StoppedLooking()
     {
         Destroy(InteractText.gameObject, 0.3f);
-
+        outline.enabled = false;
     }
 
     // Start is called before the first frame update
-    void Start()
-    {
-
-    }
+    
 }
