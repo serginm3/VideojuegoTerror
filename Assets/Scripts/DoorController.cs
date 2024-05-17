@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -72,7 +73,15 @@ public class DoorController : Interactor
     void Start()
     {
         anim = gameObject.GetComponent<Animation>();
-        anim["DoorAnimation"].layer = 123;
+
+        if (!isTrapdoor)
+        {
+            anim["DoorAnimation"].layer = 123;
+
+        }
+       
+    
+        
     }
 
     // Update is called once per frame

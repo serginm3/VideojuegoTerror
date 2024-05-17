@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -12,9 +13,11 @@ public class keyalmacenscript : Interactor
     
     void Start()
     {
+       
+            outline = this.gameObject.GetComponent<Outline>();
+            outline.enabled = false;
+
         
-        outline = this.gameObject.GetComponent<Outline>();
-        outline.enabled = false;
     }
     void Update()
     {
