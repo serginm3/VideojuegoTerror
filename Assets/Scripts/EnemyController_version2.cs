@@ -87,7 +87,7 @@ public class EnemyController_version2 : MonoBehaviour
         canSeePlayer = hit.transform.gameObject.layer == targetLayer;
         if (canSeePlayer)
         {
-            Debug.Log("te veo");
+            //.Log("te veo");
         }
 
         

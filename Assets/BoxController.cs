@@ -28,6 +28,7 @@ public class BoxController : MonoBehaviour
        
         if (buttonPushed)
         {
+            KillBoss.instance.ActivateKill();
             rb.isKinematic = true;
             if (destinationPoints != null && destinationPoints.Count > 0)
             {

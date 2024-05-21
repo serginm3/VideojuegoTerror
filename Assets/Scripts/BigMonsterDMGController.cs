@@ -7,12 +7,13 @@ using UnityEngine.SceneManagement;
 public class BigMonsterDMGController : MonoBehaviour
 {
     public static BigMonsterDMGController instance;
-    public int HP = 5;
-    public int fase = 3;
+    public int HP = 3;
+    public int fase = 0;
     private Animator anim;
     public bool isKillable = false;
     public AudioSource growlMonster;
     public AudioSource breathMonster;
+    private int counterStun = 0;
 
     private void Awake()
     {
@@ -27,7 +28,6 @@ public class BigMonsterDMGController : MonoBehaviour
     }
     public void TakeDamage(int damage)
     {
-        Debug.Log("NOOO DAÑITO");
         HP = HP - damage;
 
         anim.SetTrigger("hit");
@@ -35,7 +35,6 @@ public class BigMonsterDMGController : MonoBehaviour
         if (HP < 1)
         {
             GetComponent<EnemyController_version2>().Stun();
-            HP = 5;
             if (isKillable)
             {
                 fase = fase - 1;
@@ -67,7 +66,12 @@ public class BigMonsterDMGController : MonoBehaviour
     public void StunEnemy()
     {
         anim.SetTrigger("hit");
+        counterStun++;
 
-        GetComponent<EnemyController_version2>().Stun();
+        if (counterStun == 4)
+        {
+            GetComponent<EnemyController_version2>().Stun();
+            counterStun = 0;
+        }
     }
 }

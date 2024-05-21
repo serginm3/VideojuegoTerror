@@ -62234,7 +62234,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2845660098293746005, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: fase
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2845660098293746005, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: isKillable
@@ -91990,8 +91990,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.992256, y: 1.5825069, z: 1.2848665}
-  m_Center: {x: 0.060235016, y: 0.64800507, z: 0.30389518}
+  m_Size: {x: 0.9035442, y: 1.5825069, z: 1.0555171}
+  m_Center: {x: 0.104590766, y: 0.64800507, z: 0.25624773}
 --- !u!4 &1219796341 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 494596, guid: acb5b460622c8ee4b825a3e68c33c1b6, type: 3}
