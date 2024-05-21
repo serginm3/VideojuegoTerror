@@ -77,7 +77,7 @@ public class gunController : MonoBehaviour
                     var bigMonsterDmgController = parentObject.GetComponentInChildren<BigMonsterDMGController>();
                     if (bigMonsterDmgController != null)
                     {
-                        bigMonsterDmgController.TakeDamage(damage);
+                        bigMonsterDmgController.StunEnemy();
                     }
                     else
                     {
