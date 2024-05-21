@@ -8,6 +8,7 @@ public class ImanPickUp : Interactor
     public bool isTaken = false;
     public Outline outline;
 
+
     private void Awake()
     {
         instance = this;

@@ -51,6 +51,7 @@ public class ImanSpawner : Interactor
         if (isInside)
         {
             ImanOn();
+            BoxController.instance.StopBox();
             done = true;
             isInside = false;
         }

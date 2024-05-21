@@ -49,18 +49,6 @@ public class BoxController : MonoBehaviour
 
     }
 
-    public void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Player"))
-        {
-            BoxesSpawner.instance.SetTouched(true);
-            anim.SetBool("isTouched", true);
-            anim.enabled = false;
-        }
-
-        
-    }
-
     public void ActivateIman()
     {
         imanActive = true;
@@ -74,5 +62,12 @@ public class BoxController : MonoBehaviour
     public void SetFalling()
     {
         BoxesSpawner.instance.HasFallen(gameObject);
+    }
+
+    public void StopBox()
+    {
+        BoxesSpawner.instance.SetTouched(true);
+        anim.SetBool("isTouched", true);
+        anim.enabled = false;
     }
 }
