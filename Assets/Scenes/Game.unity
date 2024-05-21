@@ -62240,6 +62240,14 @@ PrefabInstance:
       propertyPath: isKillable
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2845660098293746005, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: growlMonster
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2845660098293746005, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
+      propertyPath: breathMonster
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 5048683417974005345, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: player
       value: 
