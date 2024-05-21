@@ -146,7 +146,7 @@ public class EnemyController_version2 : MonoBehaviour
 
     public IEnumerator StunnedTime()
     {
-        yield return new WaitForSeconds(2.0f);
+        yield return new WaitForSeconds(10.0f);
         state = "patrol";
         agent.isStopped = false;
     }
