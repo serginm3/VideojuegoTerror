@@ -9,8 +9,11 @@ public class KillBoss : MonoBehaviour
 
     public void OnTriggerEnter(Collider other)
     {
+
+        Debug.Log("iiiiii");
         if (other.CompareTag("Boss"))
         {
+            Debug.Log("Hola");
             BigMonsterDMGController.instance.TakeDamage(1);
         }
     }
