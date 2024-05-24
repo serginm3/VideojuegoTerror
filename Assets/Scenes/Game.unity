@@ -52161,6 +52161,7 @@ GameObject:
   - component: {fileID: 581694498}
   - component: {fileID: 581694505}
   - component: {fileID: 581694504}
+  - component: {fileID: 581694506}
   m_Layer: 7
   m_Name: Piso3
   m_TagString: Untagged
@@ -52292,7 +52293,7 @@ Animation:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 581694497}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Animation: {fileID: 7400000, guid: aecb7fb5798d8ca4b8b87c158c3bdaa1, type: 2}
   m_Animations:
@@ -52319,6 +52320,27 @@ MonoBehaviour:
   precomputeOutline: 0
   bakeKeys: []
   bakeValues: []
+--- !u!95 &581694506
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 581694497}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: eb8c84def89202c45ae47360c76b3a06, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &582851933
 GameObject:
   m_ObjectHideFlags: 0
@@ -125021,7 +125043,6 @@ GameObject:
   - component: {fileID: 1486265278}
   - component: {fileID: 1486265280}
   - component: {fileID: 1486265279}
-  - component: {fileID: 1486265281}
   m_Layer: 0
   m_Name: Luz Bombilla
   m_TagString: Untagged
@@ -125052,7 +125073,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1486265277}
-  m_Enabled: 0
+  m_Enabled: 1
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 5931a1e7c9b772f4eace4600c6e0e0e3, type: 2}
   m_CullingMode: 0
@@ -125127,21 +125148,6 @@ Light:
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
   m_ShadowAngle: 0
---- !u!111 &1486265281
-Animation:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1486265277}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Animation: {fileID: 7400000, guid: 803f157323893c444b991df3a192fec6, type: 2}
-  m_Animations: []
-  m_WrapMode: 0
-  m_PlayAutomatically: 1
-  m_AnimatePhysics: 0
-  m_CullingType: 0
 --- !u!1001 &1489511464
 PrefabInstance:
   m_ObjectHideFlags: 0
