@@ -40,17 +40,16 @@ public class keyalmacenscript : Interactor
             
         }
         outline.enabled = true;
-        OnPickup?.Invoke();
     }
 
     public override void Use() {
-        Debug.Log("hola B");
+        
 
         OnPickup?.Invoke(); // You can replace this with your own door-opening logic
 
 
         // Make the pickup object disappear
-        gameObject.SetActive(false);
+        
 
 
     }
@@ -59,5 +58,15 @@ public class keyalmacenscript : Interactor
     {
         outline.enabled = false;
         Destroy(InteractText.gameObject, 0.3f);
+    }
+
+    public void deactivateColider()
+    {
+        gameObject.GetComponent<BoxCollider>().enabled = false;
+    }
+
+    public void dissapear()
+    {
+        gameObject.SetActive(false);
     }
 }
