@@ -12,6 +12,7 @@ public class ButtonPusher : Interactor
     private int pushedCounter = 0;
     private bool playerTouched = false;
     public bool done = true;
+    public AudioSource audio;
 
     private void Awake()
     {
@@ -31,6 +32,9 @@ public class ButtonPusher : Interactor
 
     public override void Use()
     {
+
+        audio.Play();
+
         if (door != null)
         {
             door.SetActive(false);

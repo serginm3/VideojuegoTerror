@@ -11,6 +11,7 @@ public class keyalmacenscript : Interactor
     public GameObject doorLight;
     public Outline outline;
     public UnityEvent OnPickup;
+    public AudioSource audio;
 
 
     void Start()
@@ -40,6 +41,11 @@ public class keyalmacenscript : Interactor
             
         }
         outline.enabled = true;
+    }
+
+    public void MakeSound()
+    {
+        audio.Play();
     }
 
     public override void Use() {

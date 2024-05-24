@@ -21,14 +21,22 @@ public class GhoulController_version2 : MonoBehaviour
     public string targetLayerName;
     public LayerMask obstructionMask;
 
+    public bool couldSeePlayer = false;
     public bool canSeePlayer = false;
 
     public Collider[] objectives;
 
     private int targetLayer;
     bool isDead = false;
+    public AudioSource audio;
 
-    
+    public void MakeSound()
+    {
+        if (!isDead && canSeePlayer)
+        {
+            audio.Play();
+        }
+    }
 
     private void Start()
     {
@@ -120,6 +128,7 @@ public class GhoulController_version2 : MonoBehaviour
         {
             if (!canSeePlayer)
             {
+                couldSeePlayer = false;
                 if (state != "stunned")
                 {
 
@@ -137,8 +146,18 @@ public class GhoulController_version2 : MonoBehaviour
             }
             else
             {
+                /*if (!couldSeePlayer)
+                {
+                    if (!audio.isPlaying())
+                    {
+                        this.MakeSound();
+                    }
+                }
+                couldSeePlayer = true;*/
+
                 if (state != "stunned")
                 {
+                    
                     state = "Chasing";
                     FollowPlayer();
                 }
