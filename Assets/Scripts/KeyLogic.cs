@@ -30,12 +30,12 @@ public class KeyLogic : Interactor
 
     public override void Use()
     {
-        for (int i = 0; i < list.Length; i++)
-        {
-            list[i].SetActive(false);
+        GameObject Inventory = GameObject.Find("Inventory");
+        Inventory.GetComponent<InventoryList>().InvList.Add(gameObject);
 
-        }
         gameObject.SetActive(false);
+
+
     }
 
     public override void StoppedLooking()

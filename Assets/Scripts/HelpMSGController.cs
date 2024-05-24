@@ -10,7 +10,7 @@ public class HelpMSGController : Interactor
 
     public override void Looking()
     {
-        //Debug.Log("Trapdoor");
+
 
 
         GameObject HelpText = GameObject.Find("HelpText");

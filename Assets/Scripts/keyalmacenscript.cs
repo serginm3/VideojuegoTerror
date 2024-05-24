@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class keyalmacenscript : Interactor
 {
@@ -9,8 +10,9 @@ public class keyalmacenscript : Interactor
     public GameObject door; // Reference to the door object
     public GameObject doorLight;
     public Outline outline;
-    
-    
+    public UnityEvent OnPickup;
+
+
     void Start()
     {
        
@@ -26,7 +28,7 @@ public class keyalmacenscript : Interactor
 
     public override void Looking()
     {
-        Debug.Log("hola A");
+
         if (InteractText == null)
         {
             Vector3 pos = new Vector3(0f, 0.5f, 0f);
@@ -38,23 +40,17 @@ public class keyalmacenscript : Interactor
             
         }
         outline.enabled = true;
+        OnPickup?.Invoke();
     }
 
     public override void Use() {
         Debug.Log("hola B");
-        if (door != null)
-        {
-            door.SetActive(false); // You can replace this with your own door-opening logic
-        }
+
+        OnPickup?.Invoke(); // You can replace this with your own door-opening logic
+
 
         // Make the pickup object disappear
         gameObject.SetActive(false);
-
-        if (doorLight != null)
-        {
-            doorLight.SetActive(true);
-
-        }
 
 
     }
