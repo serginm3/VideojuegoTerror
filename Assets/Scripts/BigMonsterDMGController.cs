@@ -7,8 +7,7 @@ using UnityEngine.SceneManagement;
 public class BigMonsterDMGController : MonoBehaviour
 {
     public static BigMonsterDMGController instance;
-    public int HP = 3;
-    public int fase = 0;
+    public int HP = 1;
     private Animator anim;
     public bool isKillable = false;
     public AudioSource growlMonster;
@@ -18,6 +17,14 @@ public class BigMonsterDMGController : MonoBehaviour
     private void Awake()
     {
         instance = this;
+        Debug.Log("[BUG] HOLA");
+    }
+
+    [ContextMenu("Test")]
+    public void testSiRula ()
+    {
+
+        TakeDamage(1);
     }
 
     // Update is called once per frame
@@ -31,23 +38,23 @@ public class BigMonsterDMGController : MonoBehaviour
         HP = HP - damage;
 
         anim.SetTrigger("hit");
-        Debug.Log("Monster: " + HP);
+        Debug.Log("[BUG] Monster: " + HP);
         if (HP < 1)
         {
+            Debug.Log(GetComponent<EnemyController_version2>() == null);
             GetComponent<EnemyController_version2>().Stun();
+            Debug.Log("[BUG] isKillable " + isKillable);
             if (isKillable)
             {
-                fase = fase - 1;
-                if (fase < 1)
-                {
-                    gameObject.SetActive(false);
+                Debug.Log("[BUG] Hello there");
+                gameObject.SetActive(false);
                     Time.timeScale = 1f;
                     SceneManager.LoadScene("Outro");
                     //SceneManager.LoadScene("Menu");
                     Cursor.lockState = CursorLockMode.None;
-                }
             }
-        }
+        }else
+            Debug.Log("[BUG] nope");
     }
 
     public void playGrowlSound ()
