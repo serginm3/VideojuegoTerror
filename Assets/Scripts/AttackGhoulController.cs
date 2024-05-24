@@ -11,6 +11,7 @@ public class AttackGhoulController : MonoBehaviour
 
     private void Start()
     {
+       
         anim = gameObject.GetComponentInParent<Animator>();
     }
     void OnTriggerStay(Collider player)

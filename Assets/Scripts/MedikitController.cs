@@ -28,6 +28,8 @@ public class MedikitController : Interactor
 
         GameObject.Find("HP").GetComponent<HPController>().UpdateHealth(+1);
 
+        this.gameObject.SetActive(false);
+
     }
 
     public override void StoppedLooking()

@@ -75,9 +75,13 @@ public class gunController : MonoBehaviour
                 {
                     Debug.Log("Parent object: " + parentObject.name);
                     var bigMonsterDmgController = parentObject.GetComponentInChildren<BigMonsterDMGController>();
+                    var GhoulDmgController = parentObject.GetComponentInChildren<GhoulDMGController>();
                     if (bigMonsterDmgController != null)
                     {
                         bigMonsterDmgController.StunEnemy();
+                    }
+                    else if (GhoulDmgController != null){
+                        GhoulDmgController.TakeDamage(1);
                     }
                     else
                     {

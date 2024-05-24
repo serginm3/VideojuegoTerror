@@ -26,6 +26,7 @@ public class GhoulController_version2 : MonoBehaviour
     public Collider[] objectives;
 
     private int targetLayer;
+    bool isDead = false;
 
     
 
@@ -115,29 +116,35 @@ public class GhoulController_version2 : MonoBehaviour
     }
     void Update()
     {
-        if (!canSeePlayer) {
-            if (state != "stunned")
+        if(!isDead)
+        {
+            if (!canSeePlayer)
             {
-
-                if (agent.remainingDistance <= agent.stoppingDistance) //done with path
+                if (state != "stunned")
                 {
-                    Vector3 point;
-                    if (RandomPoint(transform.position, 10, out point)) //pass in our centre point and radius of area
+
+                    if (agent.remainingDistance <= agent.stoppingDistance) //done with path
                     {
-                        state = "patrol";
-                        Debug.DrawRay(point, Vector3.up, Color.blue, 1.0f); //so you can see with gizmos
-                        agent.SetDestination(point);
+                        Vector3 point;
+                        if (RandomPoint(transform.position, 10, out point)) //pass in our centre point and radius of area
+                        {
+                            state = "patrol";
+                            Debug.DrawRay(point, Vector3.up, Color.blue, 1.0f); //so you can see with gizmos
+                            agent.SetDestination(point);
+                        }
                     }
                 }
             }
-        } else
-        {
-            if (state != "stunned")
+            else
             {
-                state = "Chasing";
-                FollowPlayer();
+                if (state != "stunned")
+                {
+                    state = "Chasing";
+                    FollowPlayer();
+                }
             }
         }
+        
 
         //Color color = new Color(0.0f, 0.0f, 1.0f);
         //Debug.DrawLine(transform.position + new Vector3(0.0f, 3.0f, 0.0f), target.position, color);
@@ -148,7 +155,6 @@ public class GhoulController_version2 : MonoBehaviour
     {
         yield return new WaitForSeconds(10.0f);
         state = "patrol";
-        agent.isStopped = false;
     }
     bool RandomPoint(Vector3 center, float range, out Vector3 result)
     {
@@ -166,6 +172,10 @@ public class GhoulController_version2 : MonoBehaviour
         result = Vector3.zero;
         return false;
     }
-
+    public void Dead()
+    {
+        isDead = true;
+        this.GetComponentInChildren<SphereCollider>().enabled = false;
+    }
 }
 
