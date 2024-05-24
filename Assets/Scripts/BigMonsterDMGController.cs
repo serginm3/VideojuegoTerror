@@ -42,7 +42,8 @@ public class BigMonsterDMGController : MonoBehaviour
                 {
                     gameObject.SetActive(false);
                     Time.timeScale = 1f;
-                    SceneManager.LoadScene("Menu");
+                    SceneManager.LoadScene("Outro");
+                    //SceneManager.LoadScene("Menu");
                     Cursor.lockState = CursorLockMode.None;
                 }
             }
