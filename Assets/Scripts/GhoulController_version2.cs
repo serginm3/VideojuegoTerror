@@ -28,14 +28,18 @@ public class GhoulController_version2 : MonoBehaviour
 
     private int targetLayer;
     bool isDead = false;
-    public AudioSource audio;
+    public AudioSource GhoulBreath;
 
     public void MakeSound()
     {
-        if (!isDead && canSeePlayer)
-        {
-            audio.Play();
-        }
+       //if (!isDead) //!isDead && GhoulBreath != null
+        //{
+            GhoulBreath.Play();
+            Debug.Log("Breath in");
+
+        //} 
+       
+       
     }
 
     private void Start()
@@ -124,8 +128,12 @@ public class GhoulController_version2 : MonoBehaviour
     }
     void Update()
     {
-        if(!isDead)
+
+        if (!isDead)
         {
+
+            MakeSound();
+
             if (!canSeePlayer)
             {
                 couldSeePlayer = false;

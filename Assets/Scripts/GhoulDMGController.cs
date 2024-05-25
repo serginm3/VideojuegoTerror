@@ -34,6 +34,11 @@ public class GhoulDMGController : MonoBehaviour
         HP = HP - damage;
 
         Debug.Log("Monster: " + HP);
+        if (!isDead && !(HP <= 0))
+        {
+            playGrowlSound();
+
+        }
         if (HP < 1)
         {
             GetComponent<GhoulController_version2>().Stun();
