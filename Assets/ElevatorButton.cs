@@ -9,12 +9,17 @@ public class ElevatorButton : Interactor
     public Outline outline;
     public override void Looking()
     {
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().text = "Pulsa E para usar";
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
         outline.enabled = true;
     }
 
     public override void StoppedLooking()
     {
         outline.enabled = false;
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
     }
     void Start()
     {

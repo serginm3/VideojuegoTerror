@@ -16,14 +16,9 @@ public class BotonPickupLogic : Interactor
     public override void Looking()
     {
         //Debug.Log("Trapdoor");
-        if (InteractText == null)
-        {
-            Vector3 pos = new Vector3(0f, 0.5f, 0f);
-            InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
-            InteractText.text = "Presiona E para recoger";
-            InteractText.fontSize = 2;
-
-        }
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().text = "Pulsa E para recoger";
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
 
         outline.enabled = true;
 
@@ -39,8 +34,10 @@ public class BotonPickupLogic : Interactor
 
     public override void StoppedLooking()
     {
-        Destroy(InteractText.gameObject, 0.3f);
+        
         outline.enabled = false;
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
     }
 
     // Start is called before the first frame update

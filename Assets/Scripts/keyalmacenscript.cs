@@ -12,6 +12,7 @@ public class keyalmacenscript : Interactor
     public Outline outline;
     public UnityEvent OnPickup;
     public AudioSource audio;
+    public string TextUse;
 
 
     void Start()
@@ -19,8 +20,9 @@ public class keyalmacenscript : Interactor
        
             outline = this.gameObject.GetComponent<Outline>();
             outline.enabled = false;
-
         
+
+
     }
     void Update()
     {
@@ -29,17 +31,12 @@ public class keyalmacenscript : Interactor
 
     public override void Looking()
     {
+        GameObject InteractText = GameObject.Find("InteractText");
+        Debug.Log(TextUse.ToString());
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().SetText("Puesa E para usar");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
 
-        if (InteractText == null)
-        {
-            Vector3 pos = new Vector3(0f, 0.5f, 0f);
-            InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
-            InteractText.text = "Presiona E para recoger";
-            InteractText.fontSize = 2;
-            Debug.Log("Key");
-
-            
-        }
+        
         outline.enabled = true;
     }
 
@@ -63,7 +60,9 @@ public class keyalmacenscript : Interactor
     public override void StoppedLooking()
     {
         outline.enabled = false;
-        Destroy(InteractText.gameObject, 0.3f);
+        GameObject InteractText = GameObject.Find("InteractText");
+
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
     }
 
     public void deactivateColider()

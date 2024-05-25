@@ -14,6 +14,7 @@ public class HPController : MonoBehaviour
     {
         HpUI = GetComponent<TMPro.TextMeshProUGUI>();
         HpUI.text = "HP: " + Hp;
+        HpUI.color = Color.green;
     }
 
     // Update is called once per frame

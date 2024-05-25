@@ -16,6 +16,7 @@ public class DoorController : Interactor
     {
         
         GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().text = "Pulsa E para abrir";
         InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
     }
 

@@ -23,10 +23,10 @@ public class ButtonPusher : Interactor
     {
         if (InteractText == null)
         {
-            Vector3 pos = new Vector3(0f, 0.5f, 0f);
-            InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
-            InteractText.text = "Presiona E para activar imán";
-            InteractText.fontSize = 2;
+            GameObject InteractText = GameObject.Find("InteractText");
+            InteractText.GetComponent<TMPro.TextMeshProUGUI>().text = "Presiona E para activar imán";
+            InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
+
         }
     }
 
@@ -71,7 +71,8 @@ public class ButtonPusher : Interactor
     }
     public override void StoppedLooking()
     {
-        Destroy(InteractText.gameObject, 0.3f);
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
     }
 
     public bool GetPushed()

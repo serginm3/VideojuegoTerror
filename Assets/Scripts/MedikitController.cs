@@ -8,15 +8,9 @@ public class MedikitController : Interactor
     public override void Looking()
     {
         //Debug.Log("Trapdoor");
-        if (InteractText == null)
-        {
-            Vector3 pos = new Vector3(0f, 0.5f, 0f);
-            InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
-            InteractText.text = "Presiona E para curarte";
-            InteractText.fontSize = 2;
-            Debug.Log("Medikit");
-
-        }
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().text = "Pulsa E para curarte";
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
 
 
 
@@ -34,7 +28,8 @@ public class MedikitController : Interactor
 
     public override void StoppedLooking()
     {
-        Destroy(InteractText.gameObject, 0.3f);
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
 
     }
 

@@ -25,10 +25,10 @@ public class AscensorController : Interactor
         {
             if (InteractText == null)
             {
-                Vector3 pos = new Vector3(0f, 1f, 0f);
-                InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
-                InteractText.text = "Presiona E para usar el ascensor";
-                Debug.Log("Trapdoor");
+
+                GameObject InteractText = GameObject.Find("InteractText");
+                InteractText.GetComponent<TMPro.TextMeshProUGUI>().text = "Presiona E para usar el ascensor";
+                InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
 
 
             }
@@ -37,11 +37,10 @@ public class AscensorController : Interactor
         {
             if (InteractText == null)
             {
-                Vector3 pos = new Vector3(0f, 1f, 0f);
-                InteractText = Instantiate(InteractPrefab, transform.position + pos, Camera.main.transform.rotation);
-                InteractText.text = "Colocar boton del ascensor";
-                Debug.Log("Trapdoor");
 
+                GameObject InteractText = GameObject.Find("InteractText");
+                InteractText.GetComponent<TMPro.TextMeshProUGUI>().text = "Presiona E para colocar el boton";
+                InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = true;
 
             }
         }
@@ -86,7 +85,8 @@ public class AscensorController : Interactor
 
     public override void StoppedLooking()
     {
-        Destroy(InteractText.gameObject, 0.3f);
+        GameObject InteractText = GameObject.Find("InteractText");
+        InteractText.GetComponent<TMPro.TextMeshProUGUI>().enabled = false;
         outline.enabled = false;
     }
 

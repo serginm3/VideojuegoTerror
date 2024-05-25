@@ -71529,6 +71529,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   audio: {fileID: 0}
+  TextUse: '"Pulsa E para recoger"'
 --- !u!64 &821329259
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -93004,6 +93005,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   audio: {fileID: 0}
+  TextUse: 
 --- !u!65 &1103400564
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -104608,6 +104610,86 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_colorMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0.99247044
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColor.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2100000, guid: 79459efec17a4d00a321bdcc27bbc385, type: 2}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4278255103
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_enableVertexGradient
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.topLeft.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.topLeft.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.topLeft.r
+      value: 0.89986145
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.topRight.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.topRight.g
+      value: 0.6320754
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.topRight.r
+      value: 0.57380015
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.bottomLeft.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.bottomLeft.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.bottomLeft.r
+      value: 0.89986145
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.bottomRight.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.bottomRight.g
+      value: 0.6320754
+      objectReference: {fileID: 0}
+    - target: {fileID: 147769419281196341, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
+      propertyPath: m_fontColorGradient.bottomRight.r
+      value: 0.57380015
+      objectReference: {fileID: 0}
     - target: {fileID: 178446458298891274, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -104622,15 +104704,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 134.862
+      value: 90.7
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -10.84
+      value: 5.08
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 36.06
+      value: -7.91
       objectReference: {fileID: 0}
     - target: {fileID: 4205010547139136971, guid: f1f941102d6be6947bbb4152b83e9227, type: 3}
       propertyPath: m_LocalRotation.w
@@ -134932,6 +135014,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   audio: {fileID: 1672643678}
+  TextUse: Pulsa E para usar
 --- !u!65 &1672643674
 BoxCollider:
   m_ObjectHideFlags: 0
