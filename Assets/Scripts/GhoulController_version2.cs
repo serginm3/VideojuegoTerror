@@ -51,6 +51,7 @@ public class GhoulController_version2 : MonoBehaviour
         StartCoroutine(FOVRoutine());
         Debug.Log("check despues");
         anim.SetBool("isWalking",true);
+        MakeSound();
     }
 
     private IEnumerator FOVRoutine()
@@ -132,7 +133,7 @@ public class GhoulController_version2 : MonoBehaviour
         if (!isDead)
         {
 
-            MakeSound();
+            
 
             if (!canSeePlayer)
             {
@@ -202,6 +203,7 @@ public class GhoulController_version2 : MonoBehaviour
     public void Dead()
     {
         isDead = true;
+        GhoulBreath.Stop();
         this.GetComponentInChildren<SphereCollider>().enabled = false;
     }
 }
