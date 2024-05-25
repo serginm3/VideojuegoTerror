@@ -72152,7 +72152,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2845660098293746005, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: HP
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 2845660098293746005, guid: 66af29c4460e0cf4ab3c5235061266e8, type: 3}
       propertyPath: fase
